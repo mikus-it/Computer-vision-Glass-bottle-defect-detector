@@ -1,8 +1,5 @@
 # Stikla pudeļu iepakojuma defektu noteikšanas prototips
 
-Bakalaura darba "Datorredzē balstītas stikla pudeļu defektu noteikšanas sistēmas izstrāde
-simulētos ražošanas apstākļos" programmatūra. Autors: Mikus Ozols, Vidzemes Augstskola.
-
 Prototips katrai pudelei saņem divus attēlus (sānskatu un augšskatu) un nosaka, vai tā ir
 DERĪGA vai BRĀĶIS, norādot vienu vai vairākus iemeslus: trūkstošs kroņkorķis, anomāls
 kroņkorķis, trūkstoša etiķete, anomāla etiķete, šķība etiķete, nepietiekams pildījums,
