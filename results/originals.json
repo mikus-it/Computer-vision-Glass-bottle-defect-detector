@@ -1,0 +1,97 @@
+[
+ {
+  "name": "derīga pudele",
+  "expected": [],
+  "found": [],
+  "status": "DERĪGA",
+  "fill": 34.00697690429688,
+  "tilt": 0.4321343057335037,
+  "label": 9.325983047485352,
+  "cap": 9.399300575256348
+ },
+ {
+  "name": "trūkstoša etiķete",
+  "expected": [
+   "trūkstoša etiķete"
+  ],
+  "found": [
+   "trūkstoša etiķete"
+  ],
+  "status": "BRĀĶIS",
+  "fill": 34.01308916015625,
+  "tilt": null,
+  "label": null,
+  "cap": 9.399300575256348
+ },
+ {
+  "name": "nepietiekams pildījums",
+  "expected": [
+   "nepietiekams pildījums"
+  ],
+  "found": [
+   "pildījuma līmenis nav nosakāms"
+  ],
+  "status": "BRĀĶIS",
+  "fill": null,
+  "tilt": 0.4173661443049757,
+  "label": 9.366615295410156,
+  "cap": 9.399300575256348
+ },
+ {
+  "name": "šķība etiķete",
+  "expected": [
+   "šķība etiķete"
+  ],
+  "found": [
+   "šķība etiķete",
+   "anomāla etiķete"
+  ],
+  "status": "BRĀĶIS",
+  "fill": 34.07800883789063,
+  "tilt": 11.762940945559986,
+  "label": 15.38859748840332,
+  "cap": 9.399300575256348
+ },
+ {
+  "name": "trūkstošs kroņkorķis (augšskatā)",
+  "expected": [
+   "trūkstošs kroņkorķis"
+  ],
+  "found": [
+   "trūkstošs kroņkorķis"
+  ],
+  "status": "BRĀĶIS",
+  "fill": 34.00697690429688,
+  "tilt": 0.4321343057335037,
+  "label": 9.325983047485352,
+  "cap": null
+ },
+ {
+  "name": "nepareizs kroņkorķis",
+  "expected": [
+   "anomāls kroņkorķis"
+  ],
+  "found": [
+   "anomāls kroņkorķis"
+  ],
+  "status": "BRĀĶIS",
+  "fill": 34.00697690429688,
+  "tilt": 0.4321343057335037,
+  "label": 9.325983047485352,
+  "cap": 26.67862892150879
+ },
+ {
+  "name": "deformēts kroņkorķis",
+  "expected": [
+   "anomāls kroņkorķis"
+  ],
+  "found": [
+   "trūkstošs kroņkorķis"
+  ],
+  "status": "BRĀĶIS",
+  "fill": 34.00697690429688,
+  "tilt": 0.4321343057335037,
+  "label": 9.325983047485352,
+  "cap": null
+ }
+]

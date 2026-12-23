@@ -1,0 +1,7947 @@
+{
+ "n": 140,
+ "counts": {
+  "": 60,
+  "trukstoss_kronkorkis": 10,
+  "anomals_kronkorkis": 10,
+  "trukstosa_etikete": 10,
+  "anomala_etikete": 10,
+  "skiba_etikete": 10,
+  "nepietiekams_pildijums": 10,
+  "parpildijums": 10,
+  "pildijums_nav_nosakams": 10
+ },
+ "conditions": [
+  {
+   "group": "Etalons",
+   "name": "bez izmaiņām",
+   "level": 0,
+   "n": 140,
+   "bottle": {
+    "tp": 79,
+    "fp": 0,
+    "fn": 1,
+    "tn": 60,
+    "precision": 1.0,
+    "recall": 0.9875,
+    "f1": 0.9937106918238994,
+    "frr": 0.0,
+    "recall_ci": [
+     0.9325356757603457,
+     0.9977900813816939
+    ],
+    "frr_ci": [
+     0.0,
+     0.06017393047793289
+    ],
+    "precision_ci": [
+     0.9536271631644004,
+     1.0
+    ]
+   },
+   "reasons": {
+    "trūkstošs kroņkorķis": {
+     "tp": 10,
+     "fp": 0,
+     "fn": 0,
+     "tn": 130,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "frr": 0.0
+    },
+    "anomāls kroņkorķis": {
+     "tp": 10,
+     "fp": 0,
+     "fn": 0,
+     "tn": 130,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "frr": 0.0
+    },
+    "trūkstoša etiķete": {
+     "tp": 10,
+     "fp": 0,
+     "fn": 0,
+     "tn": 130,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "frr": 0.0
+    },
+    "anomāla etiķete": {
+     "tp": 9,
+     "fp": 0,
+     "fn": 1,
+     "tn": 120,
+     "precision": 1.0,
+     "recall": 0.9,
+     "f1": 0.9473684210526315,
+     "frr": 0.0
+    },
+    "šķība etiķete": {
+     "tp": 10,
+     "fp": 1,
+     "fn": 0,
+     "tn": 129,
+     "precision": 0.9090909090909091,
+     "recall": 1.0,
+     "f1": 0.9523809523809523,
+     "frr": 0.007692307692307693
+    },
+    "nepietiekams pildījums": {
+     "tp": 10,
+     "fp": 1,
+     "fn": 0,
+     "tn": 129,
+     "precision": 0.9090909090909091,
+     "recall": 1.0,
+     "f1": 0.9523809523809523,
+     "frr": 0.007692307692307693
+    },
+    "pārpildījums": {
+     "tp": 10,
+     "fp": 0,
+     "fn": 0,
+     "tn": 130,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "frr": 0.0
+    },
+    "pildījuma līmenis nav nosakāms": {
+     "tp": 10,
+     "fp": 0,
+     "fn": 0,
+     "tn": 130,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "frr": 0.0
+    }
+   },
+   "types": {
+    "trūkstošs kroņkorķis": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 0,
+     "also": 0
+    },
+    "anomāls kroņkorķis": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 1,
+     "also": 0
+    },
+    "trūkstoša etiķete": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 0,
+     "also": 0
+    },
+    "anomāla etiķete": {
+     "n": 10,
+     "rejected": 9,
+     "right": 9,
+     "extra": 0,
+     "also": 0
+    },
+    "šķība etiķete": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 0,
+     "also": 10
+    },
+    "nepietiekams pildījums": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 0,
+     "also": 0
+    },
+    "pārpildījums": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 0,
+     "also": 0
+    },
+    "pildījuma līmenis nav nosakāms": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 1,
+     "also": 0
+    }
+   },
+   "kinds": {
+    "nepareizs": {
+     "n": 4,
+     "rejected": 4,
+     "right": 4
+    },
+    "iespiests": {
+     "n": 1,
+     "rejected": 1,
+     "right": 1
+    },
+    "rusa": {
+     "n": 1,
+     "rejected": 1,
+     "right": 1
+    },
+    "noskrapets": {
+     "n": 1,
+     "rejected": 1,
+     "right": 1
+    },
+    "deformets": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "sasvernies": {
+     "n": 1,
+     "rejected": 1,
+     "right": 1
+    },
+    "ieplesta": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "saburzita": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "netira": {
+     "n": 2,
+     "rejected": 1,
+     "right": 1
+    },
+    "saskrapeta": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "atlipusi": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "real_skew": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "putas": {
+     "n": 4,
+     "rejected": 4,
+     "right": 4
+    },
+    "atspidums": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "kondensats": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "zem_etiketes": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    }
+   },
+   "fill_err": {
+    "n": 120,
+    "mae": 0.1984343660481752,
+    "bias": 0.15843373250325332,
+    "p95": 0.35867841308594667,
+    "max": 5.6420732421875
+   },
+   "tilt_err": {
+    "n": 130,
+    "mae": 0.16405641434876544,
+    "bias": 0.01161125869891674,
+    "p95": 0.48154564583394543,
+    "max": 2.4817785595324673
+   },
+   "confusion": {
+    "names": [
+     "derīga",
+     "trūkstošs kroņkorķis",
+     "anomāls kroņkorķis",
+     "trūkstoša etiķete",
+     "anomāla etiķete",
+     "šķība etiķete",
+     "nepietiekams pildījums",
+     "pārpildījums",
+     "pildījuma līmenis nav nosakāms"
+    ],
+    "matrix": [
+     [
+      60,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      10,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      10,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      10,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      1,
+      0,
+      0,
+      0,
+      9,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      10,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      10,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      10,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      10
+     ]
+    ]
+   }
+  },
+  {
+   "group": "Apgaismojums",
+   "name": "spilgtums −20 %",
+   "level": 1,
+   "n": 140,
+   "bottle": {
+    "tp": 79,
+    "fp": 0,
+    "fn": 1,
+    "tn": 60,
+    "precision": 1.0,
+    "recall": 0.9875,
+    "f1": 0.9937106918238994,
+    "frr": 0.0,
+    "recall_ci": [
+     0.9325356757603457,
+     0.9977900813816939
+    ],
+    "frr_ci": [
+     0.0,
+     0.06017393047793289
+    ],
+    "precision_ci": [
+     0.9536271631644004,
+     1.0
+    ]
+   },
+   "reasons": {
+    "trūkstošs kroņkorķis": {
+     "tp": 10,
+     "fp": 0,
+     "fn": 0,
+     "tn": 130,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "frr": 0.0
+    },
+    "anomāls kroņkorķis": {
+     "tp": 10,
+     "fp": 0,
+     "fn": 0,
+     "tn": 130,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "frr": 0.0
+    },
+    "trūkstoša etiķete": {
+     "tp": 10,
+     "fp": 0,
+     "fn": 0,
+     "tn": 130,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "frr": 0.0
+    },
+    "anomāla etiķete": {
+     "tp": 9,
+     "fp": 0,
+     "fn": 1,
+     "tn": 120,
+     "precision": 1.0,
+     "recall": 0.9,
+     "f1": 0.9473684210526315,
+     "frr": 0.0
+    },
+    "šķība etiķete": {
+     "tp": 10,
+     "fp": 1,
+     "fn": 0,
+     "tn": 129,
+     "precision": 0.9090909090909091,
+     "recall": 1.0,
+     "f1": 0.9523809523809523,
+     "frr": 0.007692307692307693
+    },
+    "nepietiekams pildījums": {
+     "tp": 10,
+     "fp": 1,
+     "fn": 0,
+     "tn": 129,
+     "precision": 0.9090909090909091,
+     "recall": 1.0,
+     "f1": 0.9523809523809523,
+     "frr": 0.007692307692307693
+    },
+    "pārpildījums": {
+     "tp": 10,
+     "fp": 0,
+     "fn": 0,
+     "tn": 130,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "frr": 0.0
+    },
+    "pildījuma līmenis nav nosakāms": {
+     "tp": 10,
+     "fp": 0,
+     "fn": 0,
+     "tn": 130,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "frr": 0.0
+    }
+   },
+   "types": {
+    "trūkstošs kroņkorķis": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 0,
+     "also": 0
+    },
+    "anomāls kroņkorķis": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 1,
+     "also": 0
+    },
+    "trūkstoša etiķete": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 0,
+     "also": 0
+    },
+    "anomāla etiķete": {
+     "n": 10,
+     "rejected": 9,
+     "right": 9,
+     "extra": 0,
+     "also": 0
+    },
+    "šķība etiķete": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 0,
+     "also": 10
+    },
+    "nepietiekams pildījums": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 0,
+     "also": 0
+    },
+    "pārpildījums": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 0,
+     "also": 0
+    },
+    "pildījuma līmenis nav nosakāms": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 1,
+     "also": 0
+    }
+   },
+   "kinds": {
+    "nepareizs": {
+     "n": 4,
+     "rejected": 4,
+     "right": 4
+    },
+    "iespiests": {
+     "n": 1,
+     "rejected": 1,
+     "right": 1
+    },
+    "rusa": {
+     "n": 1,
+     "rejected": 1,
+     "right": 1
+    },
+    "noskrapets": {
+     "n": 1,
+     "rejected": 1,
+     "right": 1
+    },
+    "deformets": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "sasvernies": {
+     "n": 1,
+     "rejected": 1,
+     "right": 1
+    },
+    "ieplesta": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "saburzita": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "netira": {
+     "n": 2,
+     "rejected": 1,
+     "right": 1
+    },
+    "saskrapeta": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "atlipusi": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "real_skew": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "putas": {
+     "n": 4,
+     "rejected": 4,
+     "right": 4
+    },
+    "atspidums": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "kondensats": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "zem_etiketes": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    }
+   },
+   "fill_err": {
+    "n": 120,
+    "mae": 0.19983757720947193,
+    "bias": 0.1519082941691065,
+    "p95": 0.3792609497070321,
+    "max": 5.645759765624987
+   },
+   "tilt_err": {
+    "n": 130,
+    "mae": 0.16294772124507514,
+    "bias": 0.01158236026336554,
+    "p95": 0.48906806693956695,
+    "max": 2.2664532530940065
+   },
+   "confusion": {
+    "names": [
+     "derīga",
+     "trūkstošs kroņkorķis",
+     "anomāls kroņkorķis",
+     "trūkstoša etiķete",
+     "anomāla etiķete",
+     "šķība etiķete",
+     "nepietiekams pildījums",
+     "pārpildījums",
+     "pildījuma līmenis nav nosakāms"
+    ],
+    "matrix": [
+     [
+      60,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      10,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      10,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      10,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      1,
+      0,
+      0,
+      0,
+      9,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      10,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      10,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      10,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      10
+     ]
+    ]
+   }
+  },
+  {
+   "group": "Apgaismojums",
+   "name": "spilgtums +20 %",
+   "level": 1,
+   "n": 140,
+   "bottle": {
+    "tp": 79,
+    "fp": 0,
+    "fn": 1,
+    "tn": 60,
+    "precision": 1.0,
+    "recall": 0.9875,
+    "f1": 0.9937106918238994,
+    "frr": 0.0,
+    "recall_ci": [
+     0.9325356757603457,
+     0.9977900813816939
+    ],
+    "frr_ci": [
+     0.0,
+     0.06017393047793289
+    ],
+    "precision_ci": [
+     0.9536271631644004,
+     1.0
+    ]
+   },
+   "reasons": {
+    "trūkstošs kroņkorķis": {
+     "tp": 10,
+     "fp": 0,
+     "fn": 0,
+     "tn": 130,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "frr": 0.0
+    },
+    "anomāls kroņkorķis": {
+     "tp": 10,
+     "fp": 0,
+     "fn": 0,
+     "tn": 130,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "frr": 0.0
+    },
+    "trūkstoša etiķete": {
+     "tp": 10,
+     "fp": 0,
+     "fn": 0,
+     "tn": 130,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "frr": 0.0
+    },
+    "anomāla etiķete": {
+     "tp": 9,
+     "fp": 0,
+     "fn": 1,
+     "tn": 120,
+     "precision": 1.0,
+     "recall": 0.9,
+     "f1": 0.9473684210526315,
+     "frr": 0.0
+    },
+    "šķība etiķete": {
+     "tp": 10,
+     "fp": 0,
+     "fn": 0,
+     "tn": 130,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "frr": 0.0
+    },
+    "nepietiekams pildījums": {
+     "tp": 10,
+     "fp": 1,
+     "fn": 0,
+     "tn": 129,
+     "precision": 0.9090909090909091,
+     "recall": 1.0,
+     "f1": 0.9523809523809523,
+     "frr": 0.007692307692307693
+    },
+    "pārpildījums": {
+     "tp": 10,
+     "fp": 0,
+     "fn": 0,
+     "tn": 130,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "frr": 0.0
+    },
+    "pildījuma līmenis nav nosakāms": {
+     "tp": 10,
+     "fp": 0,
+     "fn": 0,
+     "tn": 130,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "frr": 0.0
+    }
+   },
+   "types": {
+    "trūkstošs kroņkorķis": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 0,
+     "also": 0
+    },
+    "anomāls kroņkorķis": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 1,
+     "also": 0
+    },
+    "trūkstoša etiķete": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 0,
+     "also": 0
+    },
+    "anomāla etiķete": {
+     "n": 10,
+     "rejected": 9,
+     "right": 9,
+     "extra": 0,
+     "also": 0
+    },
+    "šķība etiķete": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 0,
+     "also": 10
+    },
+    "nepietiekams pildījums": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 0,
+     "also": 0
+    },
+    "pārpildījums": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 0,
+     "also": 0
+    },
+    "pildījuma līmenis nav nosakāms": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 0,
+     "also": 0
+    }
+   },
+   "kinds": {
+    "nepareizs": {
+     "n": 4,
+     "rejected": 4,
+     "right": 4
+    },
+    "iespiests": {
+     "n": 1,
+     "rejected": 1,
+     "right": 1
+    },
+    "rusa": {
+     "n": 1,
+     "rejected": 1,
+     "right": 1
+    },
+    "noskrapets": {
+     "n": 1,
+     "rejected": 1,
+     "right": 1
+    },
+    "deformets": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "sasvernies": {
+     "n": 1,
+     "rejected": 1,
+     "right": 1
+    },
+    "ieplesta": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "saburzita": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "netira": {
+     "n": 2,
+     "rejected": 1,
+     "right": 1
+    },
+    "saskrapeta": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "atlipusi": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "real_skew": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "putas": {
+     "n": 4,
+     "rejected": 4,
+     "right": 4
+    },
+    "atspidums": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "kondensats": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "zem_etiketes": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    }
+   },
+   "fill_err": {
+    "n": 120,
+    "mae": 0.16644989735921248,
+    "bias": 0.0765757852172845,
+    "p95": 0.33671171020507695,
+    "max": 5.493369946289057
+   },
+   "tilt_err": {
+    "n": 130,
+    "mae": 0.14648189825578956,
+    "bias": -0.0063036364338297625,
+    "p95": 0.4146524072141374,
+    "max": 2.0762161742592085
+   },
+   "confusion": {
+    "names": [
+     "derīga",
+     "trūkstošs kroņkorķis",
+     "anomāls kroņkorķis",
+     "trūkstoša etiķete",
+     "anomāla etiķete",
+     "šķība etiķete",
+     "nepietiekams pildījums",
+     "pārpildījums",
+     "pildījuma līmenis nav nosakāms"
+    ],
+    "matrix": [
+     [
+      60,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      10,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      10,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      10,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      1,
+      0,
+      0,
+      0,
+      9,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      10,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      10,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      10,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      10
+     ]
+    ]
+   }
+  },
+  {
+   "group": "Apgaismojums",
+   "name": "spilgtums −40 %",
+   "level": 2,
+   "n": 140,
+   "bottle": {
+    "tp": 78,
+    "fp": 18,
+    "fn": 2,
+    "tn": 42,
+    "precision": 0.8125,
+    "recall": 0.975,
+    "f1": 0.8863636363636364,
+    "frr": 0.3,
+    "recall_ci": [
+     0.9133539994467789,
+     0.9931172511018748
+    ],
+    "frr_ci": [
+     0.19898010252726892,
+     0.42508946966390415
+    ],
+    "precision_ci": [
+     0.7229756303456031,
+     0.877976277476387
+    ]
+   },
+   "reasons": {
+    "trūkstošs kroņkorķis": {
+     "tp": 10,
+     "fp": 0,
+     "fn": 0,
+     "tn": 130,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "frr": 0.0
+    },
+    "anomāls kroņkorķis": {
+     "tp": 9,
+     "fp": 0,
+     "fn": 1,
+     "tn": 130,
+     "precision": 1.0,
+     "recall": 0.9,
+     "f1": 0.9473684210526315,
+     "frr": 0.0
+    },
+    "trūkstoša etiķete": {
+     "tp": 10,
+     "fp": 0,
+     "fn": 0,
+     "tn": 130,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "frr": 0.0
+    },
+    "anomāla etiķete": {
+     "tp": 9,
+     "fp": 0,
+     "fn": 1,
+     "tn": 120,
+     "precision": 1.0,
+     "recall": 0.9,
+     "f1": 0.9473684210526315,
+     "frr": 0.0
+    },
+    "šķība etiķete": {
+     "tp": 10,
+     "fp": 34,
+     "fn": 0,
+     "tn": 96,
+     "precision": 0.22727272727272727,
+     "recall": 1.0,
+     "f1": 0.37037037037037035,
+     "frr": 0.26153846153846155
+    },
+    "nepietiekams pildījums": {
+     "tp": 10,
+     "fp": 1,
+     "fn": 0,
+     "tn": 129,
+     "precision": 0.9090909090909091,
+     "recall": 1.0,
+     "f1": 0.9523809523809523,
+     "frr": 0.007692307692307693
+    },
+    "pārpildījums": {
+     "tp": 10,
+     "fp": 0,
+     "fn": 0,
+     "tn": 130,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "frr": 0.0
+    },
+    "pildījuma līmenis nav nosakāms": {
+     "tp": 10,
+     "fp": 0,
+     "fn": 0,
+     "tn": 130,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "frr": 0.0
+    }
+   },
+   "types": {
+    "trūkstošs kroņkorķis": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 2,
+     "also": 0
+    },
+    "anomāls kroņkorķis": {
+     "n": 10,
+     "rejected": 9,
+     "right": 9,
+     "extra": 4,
+     "also": 0
+    },
+    "trūkstoša etiķete": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 0,
+     "also": 0
+    },
+    "anomāla etiķete": {
+     "n": 10,
+     "rejected": 9,
+     "right": 9,
+     "extra": 2,
+     "also": 0
+    },
+    "šķība etiķete": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 0,
+     "also": 10
+    },
+    "nepietiekams pildījums": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 3,
+     "also": 0
+    },
+    "pārpildījums": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 4,
+     "also": 0
+    },
+    "pildījuma līmenis nav nosakāms": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 2,
+     "also": 0
+    }
+   },
+   "kinds": {
+    "nepareizs": {
+     "n": 4,
+     "rejected": 4,
+     "right": 4
+    },
+    "iespiests": {
+     "n": 1,
+     "rejected": 1,
+     "right": 1
+    },
+    "rusa": {
+     "n": 1,
+     "rejected": 1,
+     "right": 1
+    },
+    "noskrapets": {
+     "n": 1,
+     "rejected": 1,
+     "right": 1
+    },
+    "deformets": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "sasvernies": {
+     "n": 1,
+     "rejected": 0,
+     "right": 0
+    },
+    "ieplesta": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "saburzita": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "netira": {
+     "n": 2,
+     "rejected": 1,
+     "right": 1
+    },
+    "saskrapeta": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "atlipusi": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "real_skew": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "putas": {
+     "n": 4,
+     "rejected": 4,
+     "right": 4
+    },
+    "atspidums": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "kondensats": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "zem_etiketes": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    }
+   },
+   "fill_err": {
+    "n": 120,
+    "mae": 0.20644611490885445,
+    "bias": 0.15992413248697843,
+    "p95": 0.42258431396484575,
+    "max": 5.714137402343759
+   },
+   "tilt_err": {
+    "n": 128,
+    "mae": 1.0556658948425357,
+    "bias": 0.7673116744782579,
+    "p95": 2.8902997377555586,
+    "max": 4.09708383694601
+   },
+   "confusion": {
+    "names": [
+     "derīga",
+     "trūkstošs kroņkorķis",
+     "anomāls kroņkorķis",
+     "trūkstoša etiķete",
+     "anomāla etiķete",
+     "šķība etiķete",
+     "nepietiekams pildījums",
+     "pārpildījums",
+     "pildījuma līmenis nav nosakāms"
+    ],
+    "matrix": [
+     [
+      42,
+      0,
+      0,
+      0,
+      0,
+      18,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      10,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      1,
+      0,
+      9,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      10,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      1,
+      0,
+      0,
+      0,
+      9,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      10,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      10,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      10,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      10
+     ]
+    ]
+   }
+  },
+  {
+   "group": "Apgaismojums",
+   "name": "spilgtums +40 %",
+   "level": 2,
+   "n": 140,
+   "bottle": {
+    "tp": 80,
+    "fp": 0,
+    "fn": 0,
+    "tn": 60,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "frr": 0.0,
+    "recall_ci": [
+     0.954180263735425,
+     1.0
+    ],
+    "frr_ci": [
+     0.0,
+     0.06017393047793289
+    ],
+    "precision_ci": [
+     0.954180263735425,
+     1.0
+    ]
+   },
+   "reasons": {
+    "trūkstošs kroņkorķis": {
+     "tp": 10,
+     "fp": 1,
+     "fn": 0,
+     "tn": 129,
+     "precision": 0.9090909090909091,
+     "recall": 1.0,
+     "f1": 0.9523809523809523,
+     "frr": 0.007692307692307693
+    },
+    "anomāls kroņkorķis": {
+     "tp": 9,
+     "fp": 0,
+     "fn": 1,
+     "tn": 130,
+     "precision": 1.0,
+     "recall": 0.9,
+     "f1": 0.9473684210526315,
+     "frr": 0.0
+    },
+    "trūkstoša etiķete": {
+     "tp": 10,
+     "fp": 0,
+     "fn": 0,
+     "tn": 130,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "frr": 0.0
+    },
+    "anomāla etiķete": {
+     "tp": 10,
+     "fp": 0,
+     "fn": 0,
+     "tn": 120,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "frr": 0.0
+    },
+    "šķība etiķete": {
+     "tp": 10,
+     "fp": 0,
+     "fn": 0,
+     "tn": 130,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "frr": 0.0
+    },
+    "nepietiekams pildījums": {
+     "tp": 10,
+     "fp": 1,
+     "fn": 0,
+     "tn": 129,
+     "precision": 0.9090909090909091,
+     "recall": 1.0,
+     "f1": 0.9523809523809523,
+     "frr": 0.007692307692307693
+    },
+    "pārpildījums": {
+     "tp": 10,
+     "fp": 0,
+     "fn": 0,
+     "tn": 130,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "frr": 0.0
+    },
+    "pildījuma līmenis nav nosakāms": {
+     "tp": 10,
+     "fp": 0,
+     "fn": 0,
+     "tn": 130,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "frr": 0.0
+    }
+   },
+   "types": {
+    "trūkstošs kroņkorķis": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 0,
+     "also": 0
+    },
+    "anomāls kroņkorķis": {
+     "n": 10,
+     "rejected": 10,
+     "right": 9,
+     "extra": 1,
+     "also": 0
+    },
+    "trūkstoša etiķete": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 0,
+     "also": 0
+    },
+    "anomāla etiķete": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 0,
+     "also": 0
+    },
+    "šķība etiķete": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 0,
+     "also": 10
+    },
+    "nepietiekams pildījums": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 0,
+     "also": 0
+    },
+    "pārpildījums": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 0,
+     "also": 0
+    },
+    "pildījuma līmenis nav nosakāms": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 0,
+     "also": 0
+    }
+   },
+   "kinds": {
+    "nepareizs": {
+     "n": 4,
+     "rejected": 4,
+     "right": 4
+    },
+    "iespiests": {
+     "n": 1,
+     "rejected": 1,
+     "right": 1
+    },
+    "rusa": {
+     "n": 1,
+     "rejected": 1,
+     "right": 1
+    },
+    "noskrapets": {
+     "n": 1,
+     "rejected": 1,
+     "right": 1
+    },
+    "deformets": {
+     "n": 2,
+     "rejected": 2,
+     "right": 1
+    },
+    "sasvernies": {
+     "n": 1,
+     "rejected": 1,
+     "right": 1
+    },
+    "ieplesta": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "saburzita": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "netira": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "saskrapeta": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "atlipusi": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "real_skew": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "putas": {
+     "n": 4,
+     "rejected": 4,
+     "right": 4
+    },
+    "atspidums": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "kondensats": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "zem_etiketes": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    }
+   },
+   "fill_err": {
+    "n": 120,
+    "mae": 0.20876273986816493,
+    "bias": -0.07761887919108247,
+    "p95": 0.49141280029297174,
+    "max": 5.532531884765625
+   },
+   "tilt_err": {
+    "n": 130,
+    "mae": 0.14230491353655664,
+    "bias": -0.00980830166719711,
+    "p95": 0.41507586193888263,
+    "max": 1.3516123181658817
+   },
+   "confusion": {
+    "names": [
+     "derīga",
+     "trūkstošs kroņkorķis",
+     "anomāls kroņkorķis",
+     "trūkstoša etiķete",
+     "anomāla etiķete",
+     "šķība etiķete",
+     "nepietiekams pildījums",
+     "pārpildījums",
+     "pildījuma līmenis nav nosakāms"
+    ],
+    "matrix": [
+     [
+      60,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      10,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      9,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      10,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      10,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      10,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      10,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      10,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      10
+     ]
+    ]
+   }
+  },
+  {
+   "group": "Apgaismojums",
+   "name": "siltāka gaisma (±8 %)",
+   "level": 1,
+   "n": 140,
+   "bottle": {
+    "tp": 79,
+    "fp": 0,
+    "fn": 1,
+    "tn": 60,
+    "precision": 1.0,
+    "recall": 0.9875,
+    "f1": 0.9937106918238994,
+    "frr": 0.0,
+    "recall_ci": [
+     0.9325356757603457,
+     0.9977900813816939
+    ],
+    "frr_ci": [
+     0.0,
+     0.06017393047793289
+    ],
+    "precision_ci": [
+     0.9536271631644004,
+     1.0
+    ]
+   },
+   "reasons": {
+    "trūkstošs kroņkorķis": {
+     "tp": 10,
+     "fp": 1,
+     "fn": 0,
+     "tn": 129,
+     "precision": 0.9090909090909091,
+     "recall": 1.0,
+     "f1": 0.9523809523809523,
+     "frr": 0.007692307692307693
+    },
+    "anomāls kroņkorķis": {
+     "tp": 9,
+     "fp": 0,
+     "fn": 1,
+     "tn": 130,
+     "precision": 1.0,
+     "recall": 0.9,
+     "f1": 0.9473684210526315,
+     "frr": 0.0
+    },
+    "trūkstoša etiķete": {
+     "tp": 10,
+     "fp": 0,
+     "fn": 0,
+     "tn": 130,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "frr": 0.0
+    },
+    "anomāla etiķete": {
+     "tp": 9,
+     "fp": 0,
+     "fn": 1,
+     "tn": 120,
+     "precision": 1.0,
+     "recall": 0.9,
+     "f1": 0.9473684210526315,
+     "frr": 0.0
+    },
+    "šķība etiķete": {
+     "tp": 10,
+     "fp": 0,
+     "fn": 0,
+     "tn": 130,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "frr": 0.0
+    },
+    "nepietiekams pildījums": {
+     "tp": 10,
+     "fp": 1,
+     "fn": 0,
+     "tn": 129,
+     "precision": 0.9090909090909091,
+     "recall": 1.0,
+     "f1": 0.9523809523809523,
+     "frr": 0.007692307692307693
+    },
+    "pārpildījums": {
+     "tp": 10,
+     "fp": 0,
+     "fn": 0,
+     "tn": 130,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "frr": 0.0
+    },
+    "pildījuma līmenis nav nosakāms": {
+     "tp": 10,
+     "fp": 0,
+     "fn": 0,
+     "tn": 130,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "frr": 0.0
+    }
+   },
+   "types": {
+    "trūkstošs kroņkorķis": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 0,
+     "also": 0
+    },
+    "anomāls kroņkorķis": {
+     "n": 10,
+     "rejected": 10,
+     "right": 9,
+     "extra": 1,
+     "also": 0
+    },
+    "trūkstoša etiķete": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 0,
+     "also": 0
+    },
+    "anomāla etiķete": {
+     "n": 10,
+     "rejected": 9,
+     "right": 9,
+     "extra": 0,
+     "also": 0
+    },
+    "šķība etiķete": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 0,
+     "also": 10
+    },
+    "nepietiekams pildījums": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 0,
+     "also": 0
+    },
+    "pārpildījums": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 0,
+     "also": 0
+    },
+    "pildījuma līmenis nav nosakāms": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 0,
+     "also": 0
+    }
+   },
+   "kinds": {
+    "nepareizs": {
+     "n": 4,
+     "rejected": 4,
+     "right": 4
+    },
+    "iespiests": {
+     "n": 1,
+     "rejected": 1,
+     "right": 1
+    },
+    "rusa": {
+     "n": 1,
+     "rejected": 1,
+     "right": 1
+    },
+    "noskrapets": {
+     "n": 1,
+     "rejected": 1,
+     "right": 1
+    },
+    "deformets": {
+     "n": 2,
+     "rejected": 2,
+     "right": 1
+    },
+    "sasvernies": {
+     "n": 1,
+     "rejected": 1,
+     "right": 1
+    },
+    "ieplesta": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "saburzita": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "netira": {
+     "n": 2,
+     "rejected": 1,
+     "right": 1
+    },
+    "saskrapeta": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "atlipusi": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "real_skew": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "putas": {
+     "n": 4,
+     "rejected": 4,
+     "right": 4
+    },
+    "atspidums": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "kondensats": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "zem_etiketes": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    }
+   },
+   "fill_err": {
+    "n": 120,
+    "mae": 0.22153086110432815,
+    "bias": 0.18284016123453609,
+    "p95": 0.46321709716796394,
+    "max": 5.735253808593761
+   },
+   "tilt_err": {
+    "n": 130,
+    "mae": 0.13309705716108472,
+    "bias": -0.018112178818783586,
+    "p95": 0.37229707408580415,
+    "max": 0.688557679761006
+   },
+   "confusion": {
+    "names": [
+     "derīga",
+     "trūkstošs kroņkorķis",
+     "anomāls kroņkorķis",
+     "trūkstoša etiķete",
+     "anomāla etiķete",
+     "šķība etiķete",
+     "nepietiekams pildījums",
+     "pārpildījums",
+     "pildījuma līmenis nav nosakāms"
+    ],
+    "matrix": [
+     [
+      60,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      10,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      9,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      10,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      1,
+      0,
+      0,
+      0,
+      9,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      10,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      10,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      10,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      10
+     ]
+    ]
+   }
+  },
+  {
+   "group": "Apgaismojums",
+   "name": "nevienmērīgs no sāniem (±20 %)",
+   "level": 1,
+   "n": 140,
+   "bottle": {
+    "tp": 79,
+    "fp": 0,
+    "fn": 1,
+    "tn": 60,
+    "precision": 1.0,
+    "recall": 0.9875,
+    "f1": 0.9937106918238994,
+    "frr": 0.0,
+    "recall_ci": [
+     0.9325356757603457,
+     0.9977900813816939
+    ],
+    "frr_ci": [
+     0.0,
+     0.06017393047793289
+    ],
+    "precision_ci": [
+     0.9536271631644004,
+     1.0
+    ]
+   },
+   "reasons": {
+    "trūkstošs kroņkorķis": {
+     "tp": 10,
+     "fp": 1,
+     "fn": 0,
+     "tn": 129,
+     "precision": 0.9090909090909091,
+     "recall": 1.0,
+     "f1": 0.9523809523809523,
+     "frr": 0.007692307692307693
+    },
+    "anomāls kroņkorķis": {
+     "tp": 9,
+     "fp": 0,
+     "fn": 1,
+     "tn": 130,
+     "precision": 1.0,
+     "recall": 0.9,
+     "f1": 0.9473684210526315,
+     "frr": 0.0
+    },
+    "trūkstoša etiķete": {
+     "tp": 10,
+     "fp": 0,
+     "fn": 0,
+     "tn": 130,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "frr": 0.0
+    },
+    "anomāla etiķete": {
+     "tp": 9,
+     "fp": 0,
+     "fn": 1,
+     "tn": 120,
+     "precision": 1.0,
+     "recall": 0.9,
+     "f1": 0.9473684210526315,
+     "frr": 0.0
+    },
+    "šķība etiķete": {
+     "tp": 10,
+     "fp": 0,
+     "fn": 0,
+     "tn": 130,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "frr": 0.0
+    },
+    "nepietiekams pildījums": {
+     "tp": 10,
+     "fp": 1,
+     "fn": 0,
+     "tn": 129,
+     "precision": 0.9090909090909091,
+     "recall": 1.0,
+     "f1": 0.9523809523809523,
+     "frr": 0.007692307692307693
+    },
+    "pārpildījums": {
+     "tp": 10,
+     "fp": 0,
+     "fn": 0,
+     "tn": 130,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "frr": 0.0
+    },
+    "pildījuma līmenis nav nosakāms": {
+     "tp": 10,
+     "fp": 0,
+     "fn": 0,
+     "tn": 130,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "frr": 0.0
+    }
+   },
+   "types": {
+    "trūkstošs kroņkorķis": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 0,
+     "also": 0
+    },
+    "anomāls kroņkorķis": {
+     "n": 10,
+     "rejected": 10,
+     "right": 9,
+     "extra": 1,
+     "also": 0
+    },
+    "trūkstoša etiķete": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 0,
+     "also": 0
+    },
+    "anomāla etiķete": {
+     "n": 10,
+     "rejected": 9,
+     "right": 9,
+     "extra": 0,
+     "also": 0
+    },
+    "šķība etiķete": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 0,
+     "also": 10
+    },
+    "nepietiekams pildījums": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 0,
+     "also": 0
+    },
+    "pārpildījums": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 0,
+     "also": 0
+    },
+    "pildījuma līmenis nav nosakāms": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 0,
+     "also": 0
+    }
+   },
+   "kinds": {
+    "nepareizs": {
+     "n": 4,
+     "rejected": 4,
+     "right": 4
+    },
+    "iespiests": {
+     "n": 1,
+     "rejected": 1,
+     "right": 1
+    },
+    "rusa": {
+     "n": 1,
+     "rejected": 1,
+     "right": 1
+    },
+    "noskrapets": {
+     "n": 1,
+     "rejected": 1,
+     "right": 1
+    },
+    "deformets": {
+     "n": 2,
+     "rejected": 2,
+     "right": 1
+    },
+    "sasvernies": {
+     "n": 1,
+     "rejected": 1,
+     "right": 1
+    },
+    "ieplesta": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "saburzita": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "netira": {
+     "n": 2,
+     "rejected": 1,
+     "right": 1
+    },
+    "saskrapeta": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "atlipusi": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "real_skew": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "putas": {
+     "n": 4,
+     "rejected": 4,
+     "right": 4
+    },
+    "atspidums": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "kondensats": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "zem_etiketes": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    }
+   },
+   "fill_err": {
+    "n": 120,
+    "mae": 0.19211651265462237,
+    "bias": 0.14840789408365793,
+    "p95": 0.3651549584960922,
+    "max": 5.624916162109372
+   },
+   "tilt_err": {
+    "n": 130,
+    "mae": 0.14480338020542946,
+    "bias": -0.0048977250880717985,
+    "p95": 0.41402285818559903,
+    "max": 2.0236926284127925
+   },
+   "confusion": {
+    "names": [
+     "derīga",
+     "trūkstošs kroņkorķis",
+     "anomāls kroņkorķis",
+     "trūkstoša etiķete",
+     "anomāla etiķete",
+     "šķība etiķete",
+     "nepietiekams pildījums",
+     "pārpildījums",
+     "pildījuma līmenis nav nosakāms"
+    ],
+    "matrix": [
+     [
+      60,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      10,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      9,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      10,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      1,
+      0,
+      0,
+      0,
+      9,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      10,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      10,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      10,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      10
+     ]
+    ]
+   }
+  },
+  {
+   "group": "Kameras novietojums",
+   "name": "pagriezta par 1°",
+   "level": 1,
+   "n": 140,
+   "bottle": {
+    "tp": 79,
+    "fp": 2,
+    "fn": 1,
+    "tn": 58,
+    "precision": 0.9753086419753086,
+    "recall": 0.9875,
+    "f1": 0.9813664596273292,
+    "frr": 0.03333333333333333,
+    "recall_ci": [
+     0.9325356757603457,
+     0.9977900813816939
+    ],
+    "frr_ci": [
+     0.009189126490150246,
+     0.11363987528925378
+    ],
+    "precision_ci": [
+     0.9143710880286573,
+     0.9932025550898129
+    ]
+   },
+   "reasons": {
+    "trūkstošs kroņkorķis": {
+     "tp": 10,
+     "fp": 0,
+     "fn": 0,
+     "tn": 130,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "frr": 0.0
+    },
+    "anomāls kroņkorķis": {
+     "tp": 10,
+     "fp": 0,
+     "fn": 0,
+     "tn": 130,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "frr": 0.0
+    },
+    "trūkstoša etiķete": {
+     "tp": 10,
+     "fp": 0,
+     "fn": 0,
+     "tn": 130,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "frr": 0.0
+    },
+    "anomāla etiķete": {
+     "tp": 9,
+     "fp": 3,
+     "fn": 1,
+     "tn": 117,
+     "precision": 0.75,
+     "recall": 0.9,
+     "f1": 0.8181818181818182,
+     "frr": 0.025
+    },
+    "šķība etiķete": {
+     "tp": 10,
+     "fp": 6,
+     "fn": 0,
+     "tn": 124,
+     "precision": 0.625,
+     "recall": 1.0,
+     "f1": 0.7692307692307693,
+     "frr": 0.046153846153846156
+    },
+    "nepietiekams pildījums": {
+     "tp": 10,
+     "fp": 1,
+     "fn": 0,
+     "tn": 129,
+     "precision": 0.9090909090909091,
+     "recall": 1.0,
+     "f1": 0.9523809523809523,
+     "frr": 0.007692307692307693
+    },
+    "pārpildījums": {
+     "tp": 10,
+     "fp": 0,
+     "fn": 0,
+     "tn": 130,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "frr": 0.0
+    },
+    "pildījuma līmenis nav nosakāms": {
+     "tp": 10,
+     "fp": 0,
+     "fn": 0,
+     "tn": 130,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "frr": 0.0
+    }
+   },
+   "types": {
+    "trūkstošs kroņkorķis": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 1,
+     "also": 0
+    },
+    "anomāls kroņkorķis": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 1,
+     "also": 0
+    },
+    "trūkstoša etiķete": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 0,
+     "also": 0
+    },
+    "anomāla etiķete": {
+     "n": 10,
+     "rejected": 9,
+     "right": 9,
+     "extra": 0,
+     "also": 0
+    },
+    "šķība etiķete": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 0,
+     "also": 10
+    },
+    "nepietiekams pildījums": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 0,
+     "also": 0
+    },
+    "pārpildījums": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 1,
+     "also": 0
+    },
+    "pildījuma līmenis nav nosakāms": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 2,
+     "also": 0
+    }
+   },
+   "kinds": {
+    "nepareizs": {
+     "n": 4,
+     "rejected": 4,
+     "right": 4
+    },
+    "iespiests": {
+     "n": 1,
+     "rejected": 1,
+     "right": 1
+    },
+    "rusa": {
+     "n": 1,
+     "rejected": 1,
+     "right": 1
+    },
+    "noskrapets": {
+     "n": 1,
+     "rejected": 1,
+     "right": 1
+    },
+    "deformets": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "sasvernies": {
+     "n": 1,
+     "rejected": 1,
+     "right": 1
+    },
+    "ieplesta": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "saburzita": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "netira": {
+     "n": 2,
+     "rejected": 1,
+     "right": 1
+    },
+    "saskrapeta": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "atlipusi": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "real_skew": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "putas": {
+     "n": 4,
+     "rejected": 4,
+     "right": 4
+    },
+    "atspidums": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "kondensats": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "zem_etiketes": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    }
+   },
+   "fill_err": {
+    "n": 120,
+    "mae": 0.20478376790364541,
+    "bias": 0.15570822428385325,
+    "p95": 0.49812760253906896,
+    "max": 5.279503662109363
+   },
+   "tilt_err": {
+    "n": 130,
+    "mae": 1.1136936406887523,
+    "bias": -0.07043762418782228,
+    "p95": 1.3946462056893578,
+    "max": 3.112224709796373
+   },
+   "confusion": {
+    "names": [
+     "derīga",
+     "trūkstošs kroņkorķis",
+     "anomāls kroņkorķis",
+     "trūkstoša etiķete",
+     "anomāla etiķete",
+     "šķība etiķete",
+     "nepietiekams pildījums",
+     "pārpildījums",
+     "pildījuma līmenis nav nosakāms"
+    ],
+    "matrix": [
+     [
+      58,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      10,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      10,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      10,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      1,
+      0,
+      0,
+      0,
+      9,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      10,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      10,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      10,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      10
+     ]
+    ]
+   }
+  },
+  {
+   "group": "Kameras novietojums",
+   "name": "pagriezta par 3°",
+   "level": 2,
+   "n": 140,
+   "bottle": {
+    "tp": 80,
+    "fp": 60,
+    "fn": 0,
+    "tn": 0,
+    "precision": 0.5714285714285714,
+    "recall": 1.0,
+    "f1": 0.7272727272727273,
+    "frr": 1.0,
+    "recall_ci": [
+     0.954180263735425,
+     1.0
+    ],
+    "frr_ci": [
+     0.9398260695220669,
+     0.9999999999999999
+    ],
+    "precision_ci": [
+     0.4886248912364871,
+     0.6504169436707997
+    ]
+   },
+   "reasons": {
+    "trūkstošs kroņkorķis": {
+     "tp": 10,
+     "fp": 1,
+     "fn": 0,
+     "tn": 129,
+     "precision": 0.9090909090909091,
+     "recall": 1.0,
+     "f1": 0.9523809523809523,
+     "frr": 0.007692307692307693
+    },
+    "anomāls kroņkorķis": {
+     "tp": 9,
+     "fp": 0,
+     "fn": 1,
+     "tn": 130,
+     "precision": 1.0,
+     "recall": 0.9,
+     "f1": 0.9473684210526315,
+     "frr": 0.0
+    },
+    "trūkstoša etiķete": {
+     "tp": 10,
+     "fp": 0,
+     "fn": 0,
+     "tn": 130,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "frr": 0.0
+    },
+    "anomāla etiķete": {
+     "tp": 10,
+     "fp": 110,
+     "fn": 0,
+     "tn": 10,
+     "precision": 0.08333333333333333,
+     "recall": 1.0,
+     "f1": 0.15384615384615385,
+     "frr": 0.9166666666666666
+    },
+    "šķība etiķete": {
+     "tp": 8,
+     "fp": 119,
+     "fn": 2,
+     "tn": 11,
+     "precision": 0.06299212598425197,
+     "recall": 0.8,
+     "f1": 0.11678832116788321,
+     "frr": 0.9153846153846154
+    },
+    "nepietiekams pildījums": {
+     "tp": 10,
+     "fp": 1,
+     "fn": 0,
+     "tn": 129,
+     "precision": 0.9090909090909091,
+     "recall": 1.0,
+     "f1": 0.9523809523809523,
+     "frr": 0.007692307692307693
+    },
+    "pārpildījums": {
+     "tp": 10,
+     "fp": 0,
+     "fn": 0,
+     "tn": 130,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "frr": 0.0
+    },
+    "pildījuma līmenis nav nosakāms": {
+     "tp": 10,
+     "fp": 0,
+     "fn": 0,
+     "tn": 130,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "frr": 0.0
+    }
+   },
+   "types": {
+    "trūkstošs kroņkorķis": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 10,
+     "also": 0
+    },
+    "anomāls kroņkorķis": {
+     "n": 10,
+     "rejected": 10,
+     "right": 9,
+     "extra": 10,
+     "also": 0
+    },
+    "trūkstoša etiķete": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 0,
+     "also": 0
+    },
+    "anomāla etiķete": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 10,
+     "also": 0
+    },
+    "šķība etiķete": {
+     "n": 10,
+     "rejected": 10,
+     "right": 8,
+     "extra": 0,
+     "also": 10
+    },
+    "nepietiekams pildījums": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 10,
+     "also": 0
+    },
+    "pārpildījums": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 10,
+     "also": 0
+    },
+    "pildījuma līmenis nav nosakāms": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 10,
+     "also": 0
+    }
+   },
+   "kinds": {
+    "nepareizs": {
+     "n": 4,
+     "rejected": 4,
+     "right": 4
+    },
+    "iespiests": {
+     "n": 1,
+     "rejected": 1,
+     "right": 1
+    },
+    "rusa": {
+     "n": 1,
+     "rejected": 1,
+     "right": 1
+    },
+    "noskrapets": {
+     "n": 1,
+     "rejected": 1,
+     "right": 1
+    },
+    "deformets": {
+     "n": 2,
+     "rejected": 2,
+     "right": 1
+    },
+    "sasvernies": {
+     "n": 1,
+     "rejected": 1,
+     "right": 1
+    },
+    "ieplesta": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "saburzita": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "netira": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "saskrapeta": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "atlipusi": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "real_skew": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "putas": {
+     "n": 4,
+     "rejected": 4,
+     "right": 4
+    },
+    "atspidums": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "kondensats": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "zem_etiketes": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    }
+   },
+   "fill_err": {
+    "n": 120,
+    "mae": 0.22062327250162614,
+    "bias": 0.1302126890055326,
+    "p95": 0.5185417724609371,
+    "max": 5.597326220703117
+   },
+   "tilt_err": {
+    "n": 130,
+    "mae": 3.252123217312634,
+    "bias": 0.05311507879916359,
+    "p95": 3.536522493711265,
+    "max": 5.383201351196673
+   },
+   "confusion": {
+    "names": [
+     "derīga",
+     "trūkstošs kroņkorķis",
+     "anomāls kroņkorķis",
+     "trūkstoša etiķete",
+     "anomāla etiķete",
+     "šķība etiķete",
+     "nepietiekams pildījums",
+     "pārpildījums",
+     "pildījuma līmenis nav nosakāms"
+    ],
+    "matrix": [
+     [
+      0,
+      0,
+      0,
+      0,
+      60,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      10,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      9,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      10,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      10,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      2,
+      8,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      10,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      10,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      10
+     ]
+    ]
+   }
+  },
+  {
+   "group": "Kameras novietojums",
+   "name": "noliekta par 3°",
+   "level": 1,
+   "n": 140,
+   "bottle": {
+    "tp": 79,
+    "fp": 0,
+    "fn": 1,
+    "tn": 60,
+    "precision": 1.0,
+    "recall": 0.9875,
+    "f1": 0.9937106918238994,
+    "frr": 0.0,
+    "recall_ci": [
+     0.9325356757603457,
+     0.9977900813816939
+    ],
+    "frr_ci": [
+     0.0,
+     0.06017393047793289
+    ],
+    "precision_ci": [
+     0.9536271631644004,
+     1.0
+    ]
+   },
+   "reasons": {
+    "trūkstošs kroņkorķis": {
+     "tp": 10,
+     "fp": 0,
+     "fn": 0,
+     "tn": 130,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "frr": 0.0
+    },
+    "anomāls kroņkorķis": {
+     "tp": 10,
+     "fp": 0,
+     "fn": 0,
+     "tn": 130,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "frr": 0.0
+    },
+    "trūkstoša etiķete": {
+     "tp": 10,
+     "fp": 0,
+     "fn": 0,
+     "tn": 130,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "frr": 0.0
+    },
+    "anomāla etiķete": {
+     "tp": 9,
+     "fp": 0,
+     "fn": 1,
+     "tn": 120,
+     "precision": 1.0,
+     "recall": 0.9,
+     "f1": 0.9473684210526315,
+     "frr": 0.0
+    },
+    "šķība etiķete": {
+     "tp": 10,
+     "fp": 0,
+     "fn": 0,
+     "tn": 130,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "frr": 0.0
+    },
+    "nepietiekams pildījums": {
+     "tp": 10,
+     "fp": 1,
+     "fn": 0,
+     "tn": 129,
+     "precision": 0.9090909090909091,
+     "recall": 1.0,
+     "f1": 0.9523809523809523,
+     "frr": 0.007692307692307693
+    },
+    "pārpildījums": {
+     "tp": 10,
+     "fp": 0,
+     "fn": 0,
+     "tn": 130,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "frr": 0.0
+    },
+    "pildījuma līmenis nav nosakāms": {
+     "tp": 10,
+     "fp": 0,
+     "fn": 0,
+     "tn": 130,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "frr": 0.0
+    }
+   },
+   "types": {
+    "trūkstošs kroņkorķis": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 0,
+     "also": 0
+    },
+    "anomāls kroņkorķis": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 1,
+     "also": 0
+    },
+    "trūkstoša etiķete": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 0,
+     "also": 0
+    },
+    "anomāla etiķete": {
+     "n": 10,
+     "rejected": 9,
+     "right": 9,
+     "extra": 0,
+     "also": 0
+    },
+    "šķība etiķete": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 0,
+     "also": 10
+    },
+    "nepietiekams pildījums": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 0,
+     "also": 0
+    },
+    "pārpildījums": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 0,
+     "also": 0
+    },
+    "pildījuma līmenis nav nosakāms": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 0,
+     "also": 0
+    }
+   },
+   "kinds": {
+    "nepareizs": {
+     "n": 4,
+     "rejected": 4,
+     "right": 4
+    },
+    "iespiests": {
+     "n": 1,
+     "rejected": 1,
+     "right": 1
+    },
+    "rusa": {
+     "n": 1,
+     "rejected": 1,
+     "right": 1
+    },
+    "noskrapets": {
+     "n": 1,
+     "rejected": 1,
+     "right": 1
+    },
+    "deformets": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "sasvernies": {
+     "n": 1,
+     "rejected": 1,
+     "right": 1
+    },
+    "ieplesta": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "saburzita": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "netira": {
+     "n": 2,
+     "rejected": 1,
+     "right": 1
+    },
+    "saskrapeta": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "atlipusi": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "real_skew": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "putas": {
+     "n": 4,
+     "rejected": 4,
+     "right": 4
+    },
+    "atspidums": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "kondensats": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "zem_etiketes": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    }
+   },
+   "fill_err": {
+    "n": 120,
+    "mae": 0.6883977834065739,
+    "bias": 0.6723331642659488,
+    "p95": 0.9029436352538998,
+    "max": 6.26161562499999
+   },
+   "tilt_err": {
+    "n": 130,
+    "mae": 0.1369019740955408,
+    "bias": -0.015333912163195134,
+    "p95": 0.40449512361282236,
+    "max": 0.7990714857695873
+   },
+   "confusion": {
+    "names": [
+     "derīga",
+     "trūkstošs kroņkorķis",
+     "anomāls kroņkorķis",
+     "trūkstoša etiķete",
+     "anomāla etiķete",
+     "šķība etiķete",
+     "nepietiekams pildījums",
+     "pārpildījums",
+     "pildījuma līmenis nav nosakāms"
+    ],
+    "matrix": [
+     [
+      60,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      10,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      10,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      10,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      1,
+      0,
+      0,
+      0,
+      9,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      10,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      10,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      10,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      10
+     ]
+    ]
+   }
+  },
+  {
+   "group": "Kameras novietojums",
+   "name": "noliekta par 8°",
+   "level": 2,
+   "n": 140,
+   "bottle": {
+    "tp": 79,
+    "fp": 0,
+    "fn": 1,
+    "tn": 60,
+    "precision": 1.0,
+    "recall": 0.9875,
+    "f1": 0.9937106918238994,
+    "frr": 0.0,
+    "recall_ci": [
+     0.9325356757603457,
+     0.9977900813816939
+    ],
+    "frr_ci": [
+     0.0,
+     0.06017393047793289
+    ],
+    "precision_ci": [
+     0.9536271631644004,
+     1.0
+    ]
+   },
+   "reasons": {
+    "trūkstošs kroņkorķis": {
+     "tp": 10,
+     "fp": 0,
+     "fn": 0,
+     "tn": 130,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "frr": 0.0
+    },
+    "anomāls kroņkorķis": {
+     "tp": 10,
+     "fp": 0,
+     "fn": 0,
+     "tn": 130,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "frr": 0.0
+    },
+    "trūkstoša etiķete": {
+     "tp": 10,
+     "fp": 0,
+     "fn": 0,
+     "tn": 130,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "frr": 0.0
+    },
+    "anomāla etiķete": {
+     "tp": 9,
+     "fp": 0,
+     "fn": 1,
+     "tn": 120,
+     "precision": 1.0,
+     "recall": 0.9,
+     "f1": 0.9473684210526315,
+     "frr": 0.0
+    },
+    "šķība etiķete": {
+     "tp": 10,
+     "fp": 1,
+     "fn": 0,
+     "tn": 129,
+     "precision": 0.9090909090909091,
+     "recall": 1.0,
+     "f1": 0.9523809523809523,
+     "frr": 0.007692307692307693
+    },
+    "nepietiekams pildījums": {
+     "tp": 10,
+     "fp": 1,
+     "fn": 0,
+     "tn": 129,
+     "precision": 0.9090909090909091,
+     "recall": 1.0,
+     "f1": 0.9523809523809523,
+     "frr": 0.007692307692307693
+    },
+    "pārpildījums": {
+     "tp": 10,
+     "fp": 0,
+     "fn": 0,
+     "tn": 130,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "frr": 0.0
+    },
+    "pildījuma līmenis nav nosakāms": {
+     "tp": 10,
+     "fp": 0,
+     "fn": 0,
+     "tn": 130,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "frr": 0.0
+    }
+   },
+   "types": {
+    "trūkstošs kroņkorķis": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 0,
+     "also": 0
+    },
+    "anomāls kroņkorķis": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 1,
+     "also": 0
+    },
+    "trūkstoša etiķete": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 0,
+     "also": 0
+    },
+    "anomāla etiķete": {
+     "n": 10,
+     "rejected": 9,
+     "right": 9,
+     "extra": 0,
+     "also": 0
+    },
+    "šķība etiķete": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 0,
+     "also": 10
+    },
+    "nepietiekams pildījums": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 0,
+     "also": 0
+    },
+    "pārpildījums": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 0,
+     "also": 0
+    },
+    "pildījuma līmenis nav nosakāms": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 1,
+     "also": 0
+    }
+   },
+   "kinds": {
+    "nepareizs": {
+     "n": 4,
+     "rejected": 4,
+     "right": 4
+    },
+    "iespiests": {
+     "n": 1,
+     "rejected": 1,
+     "right": 1
+    },
+    "rusa": {
+     "n": 1,
+     "rejected": 1,
+     "right": 1
+    },
+    "noskrapets": {
+     "n": 1,
+     "rejected": 1,
+     "right": 1
+    },
+    "deformets": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "sasvernies": {
+     "n": 1,
+     "rejected": 1,
+     "right": 1
+    },
+    "ieplesta": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "saburzita": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "netira": {
+     "n": 2,
+     "rejected": 1,
+     "right": 1
+    },
+    "saskrapeta": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "atlipusi": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "real_skew": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "putas": {
+     "n": 4,
+     "rejected": 4,
+     "right": 4
+    },
+    "atspidums": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "kondensats": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "zem_etiketes": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    }
+   },
+   "fill_err": {
+    "n": 120,
+    "mae": 1.441389396158853,
+    "bias": 1.4395847412109362,
+    "p95": 1.7250937170410179,
+    "max": 6.964591406250001
+   },
+   "tilt_err": {
+    "n": 130,
+    "mae": 0.14579624319050227,
+    "bias": -0.006850379633038571,
+    "p95": 0.4487784782048779,
+    "max": 2.4549926434748404
+   },
+   "confusion": {
+    "names": [
+     "derīga",
+     "trūkstošs kroņkorķis",
+     "anomāls kroņkorķis",
+     "trūkstoša etiķete",
+     "anomāla etiķete",
+     "šķība etiķete",
+     "nepietiekams pildījums",
+     "pārpildījums",
+     "pildījuma līmenis nav nosakāms"
+    ],
+    "matrix": [
+     [
+      60,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      10,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      10,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      10,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      1,
+      0,
+      0,
+      0,
+      9,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      10,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      10,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      10,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      10
+     ]
+    ]
+   }
+  },
+  {
+   "group": "Kameras novietojums",
+   "name": "attālums +3 %",
+   "level": 1,
+   "n": 140,
+   "bottle": {
+    "tp": 79,
+    "fp": 0,
+    "fn": 1,
+    "tn": 60,
+    "precision": 1.0,
+    "recall": 0.9875,
+    "f1": 0.9937106918238994,
+    "frr": 0.0,
+    "recall_ci": [
+     0.9325356757603457,
+     0.9977900813816939
+    ],
+    "frr_ci": [
+     0.0,
+     0.06017393047793289
+    ],
+    "precision_ci": [
+     0.9536271631644004,
+     1.0
+    ]
+   },
+   "reasons": {
+    "trūkstošs kroņkorķis": {
+     "tp": 10,
+     "fp": 0,
+     "fn": 0,
+     "tn": 130,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "frr": 0.0
+    },
+    "anomāls kroņkorķis": {
+     "tp": 10,
+     "fp": 0,
+     "fn": 0,
+     "tn": 130,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "frr": 0.0
+    },
+    "trūkstoša etiķete": {
+     "tp": 10,
+     "fp": 0,
+     "fn": 0,
+     "tn": 130,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "frr": 0.0
+    },
+    "anomāla etiķete": {
+     "tp": 9,
+     "fp": 0,
+     "fn": 1,
+     "tn": 120,
+     "precision": 1.0,
+     "recall": 0.9,
+     "f1": 0.9473684210526315,
+     "frr": 0.0
+    },
+    "šķība etiķete": {
+     "tp": 10,
+     "fp": 0,
+     "fn": 0,
+     "tn": 130,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "frr": 0.0
+    },
+    "nepietiekams pildījums": {
+     "tp": 10,
+     "fp": 1,
+     "fn": 0,
+     "tn": 129,
+     "precision": 0.9090909090909091,
+     "recall": 1.0,
+     "f1": 0.9523809523809523,
+     "frr": 0.007692307692307693
+    },
+    "pārpildījums": {
+     "tp": 10,
+     "fp": 0,
+     "fn": 0,
+     "tn": 130,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "frr": 0.0
+    },
+    "pildījuma līmenis nav nosakāms": {
+     "tp": 10,
+     "fp": 0,
+     "fn": 0,
+     "tn": 130,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "frr": 0.0
+    }
+   },
+   "types": {
+    "trūkstošs kroņkorķis": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 0,
+     "also": 0
+    },
+    "anomāls kroņkorķis": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 1,
+     "also": 0
+    },
+    "trūkstoša etiķete": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 0,
+     "also": 0
+    },
+    "anomāla etiķete": {
+     "n": 10,
+     "rejected": 9,
+     "right": 9,
+     "extra": 0,
+     "also": 0
+    },
+    "šķība etiķete": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 0,
+     "also": 10
+    },
+    "nepietiekams pildījums": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 0,
+     "also": 0
+    },
+    "pārpildījums": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 0,
+     "also": 0
+    },
+    "pildījuma līmenis nav nosakāms": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 0,
+     "also": 0
+    }
+   },
+   "kinds": {
+    "nepareizs": {
+     "n": 4,
+     "rejected": 4,
+     "right": 4
+    },
+    "iespiests": {
+     "n": 1,
+     "rejected": 1,
+     "right": 1
+    },
+    "rusa": {
+     "n": 1,
+     "rejected": 1,
+     "right": 1
+    },
+    "noskrapets": {
+     "n": 1,
+     "rejected": 1,
+     "right": 1
+    },
+    "deformets": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "sasvernies": {
+     "n": 1,
+     "rejected": 1,
+     "right": 1
+    },
+    "ieplesta": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "saburzita": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "netira": {
+     "n": 2,
+     "rejected": 1,
+     "right": 1
+    },
+    "saskrapeta": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "atlipusi": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "real_skew": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "putas": {
+     "n": 4,
+     "rejected": 4,
+     "right": 4
+    },
+    "atspidums": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "kondensats": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "zem_etiketes": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    }
+   },
+   "fill_err": {
+    "n": 120,
+    "mae": 0.9726962978108736,
+    "bias": -0.897538556925457,
+    "p95": 1.5264490551757879,
+    "max": 4.39818125
+   },
+   "tilt_err": {
+    "n": 130,
+    "mae": 0.14921512024788947,
+    "bias": -0.0061821039265308715,
+    "p95": 0.49763561878298657,
+    "max": 2.09602689474047
+   },
+   "confusion": {
+    "names": [
+     "derīga",
+     "trūkstošs kroņkorķis",
+     "anomāls kroņkorķis",
+     "trūkstoša etiķete",
+     "anomāla etiķete",
+     "šķība etiķete",
+     "nepietiekams pildījums",
+     "pārpildījums",
+     "pildījuma līmenis nav nosakāms"
+    ],
+    "matrix": [
+     [
+      60,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      10,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      10,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      10,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      1,
+      0,
+      0,
+      0,
+      9,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      10,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      10,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      10,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      10
+     ]
+    ]
+   }
+  },
+  {
+   "group": "Kameras novietojums",
+   "name": "attālums +10 %",
+   "level": 2,
+   "n": 140,
+   "bottle": {
+    "tp": 78,
+    "fp": 3,
+    "fn": 2,
+    "tn": 57,
+    "precision": 0.9629629629629629,
+    "recall": 0.975,
+    "f1": 0.968944099378882,
+    "frr": 0.05,
+    "recall_ci": [
+     0.9133539994467789,
+     0.9931172511018748
+    ],
+    "frr_ci": [
+     0.01714919117914121,
+     0.13700734625099836
+    ],
+    "precision_ci": [
+     0.896675186197318,
+     0.9873251155414514
+    ]
+   },
+   "reasons": {
+    "trūkstošs kroņkorķis": {
+     "tp": 10,
+     "fp": 0,
+     "fn": 0,
+     "tn": 130,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "frr": 0.0
+    },
+    "anomāls kroņkorķis": {
+     "tp": 10,
+     "fp": 0,
+     "fn": 0,
+     "tn": 130,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "frr": 0.0
+    },
+    "trūkstoša etiķete": {
+     "tp": 10,
+     "fp": 0,
+     "fn": 0,
+     "tn": 130,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "frr": 0.0
+    },
+    "anomāla etiķete": {
+     "tp": 10,
+     "fp": 0,
+     "fn": 0,
+     "tn": 120,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "frr": 0.0
+    },
+    "šķība etiķete": {
+     "tp": 10,
+     "fp": 0,
+     "fn": 0,
+     "tn": 130,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "frr": 0.0
+    },
+    "nepietiekams pildījums": {
+     "tp": 8,
+     "fp": 0,
+     "fn": 2,
+     "tn": 130,
+     "precision": 1.0,
+     "recall": 0.8,
+     "f1": 0.8888888888888888,
+     "frr": 0.0
+    },
+    "pārpildījums": {
+     "tp": 10,
+     "fp": 4,
+     "fn": 0,
+     "tn": 126,
+     "precision": 0.7142857142857143,
+     "recall": 1.0,
+     "f1": 0.8333333333333334,
+     "frr": 0.03076923076923077
+    },
+    "pildījuma līmenis nav nosakāms": {
+     "tp": 10,
+     "fp": 0,
+     "fn": 0,
+     "tn": 130,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "frr": 0.0
+    }
+   },
+   "types": {
+    "trūkstošs kroņkorķis": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 0,
+     "also": 0
+    },
+    "anomāls kroņkorķis": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 0,
+     "also": 0
+    },
+    "trūkstoša etiķete": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 0,
+     "also": 0
+    },
+    "anomāla etiķete": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 1,
+     "also": 0
+    },
+    "šķība etiķete": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 0,
+     "also": 10
+    },
+    "nepietiekams pildījums": {
+     "n": 10,
+     "rejected": 8,
+     "right": 8,
+     "extra": 0,
+     "also": 0
+    },
+    "pārpildījums": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 0,
+     "also": 0
+    },
+    "pildījuma līmenis nav nosakāms": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 0,
+     "also": 0
+    }
+   },
+   "kinds": {
+    "nepareizs": {
+     "n": 4,
+     "rejected": 4,
+     "right": 4
+    },
+    "iespiests": {
+     "n": 1,
+     "rejected": 1,
+     "right": 1
+    },
+    "rusa": {
+     "n": 1,
+     "rejected": 1,
+     "right": 1
+    },
+    "noskrapets": {
+     "n": 1,
+     "rejected": 1,
+     "right": 1
+    },
+    "deformets": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "sasvernies": {
+     "n": 1,
+     "rejected": 1,
+     "right": 1
+    },
+    "ieplesta": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "saburzita": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "netira": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "saskrapeta": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "atlipusi": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "real_skew": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "putas": {
+     "n": 4,
+     "rejected": 4,
+     "right": 4
+    },
+    "atspidums": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "kondensats": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "zem_etiketes": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    }
+   },
+   "fill_err": {
+    "n": 120,
+    "mae": 2.97493421000163,
+    "bias": -2.9454079791259797,
+    "p95": 4.181327971191396,
+    "max": 5.844309716796879
+   },
+   "tilt_err": {
+    "n": 130,
+    "mae": 0.1334188207750809,
+    "bias": -0.01330144521353706,
+    "p95": 0.42353953136977435,
+    "max": 0.6765830158880872
+   },
+   "confusion": {
+    "names": [
+     "derīga",
+     "trūkstošs kroņkorķis",
+     "anomāls kroņkorķis",
+     "trūkstoša etiķete",
+     "anomāla etiķete",
+     "šķība etiķete",
+     "nepietiekams pildījums",
+     "pārpildījums",
+     "pildījuma līmenis nav nosakāms"
+    ],
+    "matrix": [
+     [
+      57,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      3,
+      0
+     ],
+     [
+      0,
+      10,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      10,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      10,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      10,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      10,
+      0,
+      0,
+      0
+     ],
+     [
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      10,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      10
+     ]
+    ]
+   }
+  },
+  {
+   "group": "Attēla kvalitāte",
+   "name": "izplūdums σ = 2 px",
+   "level": 1,
+   "n": 140,
+   "bottle": {
+    "tp": 80,
+    "fp": 0,
+    "fn": 0,
+    "tn": 60,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "frr": 0.0,
+    "recall_ci": [
+     0.954180263735425,
+     1.0
+    ],
+    "frr_ci": [
+     0.0,
+     0.06017393047793289
+    ],
+    "precision_ci": [
+     0.954180263735425,
+     1.0
+    ]
+   },
+   "reasons": {
+    "trūkstošs kroņkorķis": {
+     "tp": 10,
+     "fp": 0,
+     "fn": 0,
+     "tn": 130,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "frr": 0.0
+    },
+    "anomāls kroņkorķis": {
+     "tp": 10,
+     "fp": 0,
+     "fn": 0,
+     "tn": 130,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "frr": 0.0
+    },
+    "trūkstoša etiķete": {
+     "tp": 10,
+     "fp": 0,
+     "fn": 0,
+     "tn": 130,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "frr": 0.0
+    },
+    "anomāla etiķete": {
+     "tp": 10,
+     "fp": 0,
+     "fn": 0,
+     "tn": 120,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "frr": 0.0
+    },
+    "šķība etiķete": {
+     "tp": 10,
+     "fp": 0,
+     "fn": 0,
+     "tn": 130,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "frr": 0.0
+    },
+    "nepietiekams pildījums": {
+     "tp": 10,
+     "fp": 1,
+     "fn": 0,
+     "tn": 129,
+     "precision": 0.9090909090909091,
+     "recall": 1.0,
+     "f1": 0.9523809523809523,
+     "frr": 0.007692307692307693
+    },
+    "pārpildījums": {
+     "tp": 10,
+     "fp": 0,
+     "fn": 0,
+     "tn": 130,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "frr": 0.0
+    },
+    "pildījuma līmenis nav nosakāms": {
+     "tp": 10,
+     "fp": 0,
+     "fn": 0,
+     "tn": 130,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "frr": 0.0
+    }
+   },
+   "types": {
+    "trūkstošs kroņkorķis": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 0,
+     "also": 0
+    },
+    "anomāls kroņkorķis": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 1,
+     "also": 0
+    },
+    "trūkstoša etiķete": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 0,
+     "also": 0
+    },
+    "anomāla etiķete": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 0,
+     "also": 0
+    },
+    "šķība etiķete": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 0,
+     "also": 10
+    },
+    "nepietiekams pildījums": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 0,
+     "also": 0
+    },
+    "pārpildījums": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 0,
+     "also": 0
+    },
+    "pildījuma līmenis nav nosakāms": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 0,
+     "also": 0
+    }
+   },
+   "kinds": {
+    "nepareizs": {
+     "n": 4,
+     "rejected": 4,
+     "right": 4
+    },
+    "iespiests": {
+     "n": 1,
+     "rejected": 1,
+     "right": 1
+    },
+    "rusa": {
+     "n": 1,
+     "rejected": 1,
+     "right": 1
+    },
+    "noskrapets": {
+     "n": 1,
+     "rejected": 1,
+     "right": 1
+    },
+    "deformets": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "sasvernies": {
+     "n": 1,
+     "rejected": 1,
+     "right": 1
+    },
+    "ieplesta": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "saburzita": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "netira": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "saskrapeta": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "atlipusi": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "real_skew": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "putas": {
+     "n": 4,
+     "rejected": 4,
+     "right": 4
+    },
+    "atspidums": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "kondensats": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "zem_etiketes": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    }
+   },
+   "fill_err": {
+    "n": 120,
+    "mae": 0.20222928894043052,
+    "bias": 0.1592314654541018,
+    "p95": 0.35139070922852034,
+    "max": 5.562989941406244
+   },
+   "tilt_err": {
+    "n": 114,
+    "mae": 0.14100017124193925,
+    "bias": -0.03340466060891072,
+    "p95": 0.4729849768324583,
+    "max": 1.0968907659203526
+   },
+   "confusion": {
+    "names": [
+     "derīga",
+     "trūkstošs kroņkorķis",
+     "anomāls kroņkorķis",
+     "trūkstoša etiķete",
+     "anomāla etiķete",
+     "šķība etiķete",
+     "nepietiekams pildījums",
+     "pārpildījums",
+     "pildījuma līmenis nav nosakāms"
+    ],
+    "matrix": [
+     [
+      60,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      10,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      10,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      10,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      10,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      10,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      10,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      10,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      10
+     ]
+    ]
+   }
+  },
+  {
+   "group": "Attēla kvalitāte",
+   "name": "izplūdums σ = 5 px",
+   "level": 2,
+   "n": 140,
+   "bottle": {
+    "tp": 80,
+    "fp": 60,
+    "fn": 0,
+    "tn": 0,
+    "precision": 0.5714285714285714,
+    "recall": 1.0,
+    "f1": 0.7272727272727273,
+    "frr": 1.0,
+    "recall_ci": [
+     0.954180263735425,
+     1.0
+    ],
+    "frr_ci": [
+     0.9398260695220669,
+     0.9999999999999999
+    ],
+    "precision_ci": [
+     0.4886248912364871,
+     0.6504169436707997
+    ]
+   },
+   "reasons": {
+    "trūkstošs kroņkorķis": {
+     "tp": 10,
+     "fp": 0,
+     "fn": 0,
+     "tn": 130,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "frr": 0.0
+    },
+    "anomāls kroņkorķis": {
+     "tp": 10,
+     "fp": 120,
+     "fn": 0,
+     "tn": 10,
+     "precision": 0.07692307692307693,
+     "recall": 1.0,
+     "f1": 0.14285714285714285,
+     "frr": 0.9230769230769231
+    },
+    "trūkstoša etiķete": {
+     "tp": 10,
+     "fp": 0,
+     "fn": 0,
+     "tn": 130,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "frr": 0.0
+    },
+    "anomāla etiķete": {
+     "tp": 10,
+     "fp": 110,
+     "fn": 0,
+     "tn": 10,
+     "precision": 0.08333333333333333,
+     "recall": 1.0,
+     "f1": 0.15384615384615385,
+     "frr": 0.9166666666666666
+    },
+    "šķība etiķete": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 10,
+     "tn": 130,
+     "precision": NaN,
+     "recall": 0.0,
+     "f1": 0.0,
+     "frr": 0.0
+    },
+    "nepietiekams pildījums": {
+     "tp": 10,
+     "fp": 1,
+     "fn": 0,
+     "tn": 129,
+     "precision": 0.9090909090909091,
+     "recall": 1.0,
+     "f1": 0.9523809523809523,
+     "frr": 0.007692307692307693
+    },
+    "pārpildījums": {
+     "tp": 10,
+     "fp": 0,
+     "fn": 0,
+     "tn": 130,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "frr": 0.0
+    },
+    "pildījuma līmenis nav nosakāms": {
+     "tp": 10,
+     "fp": 0,
+     "fn": 0,
+     "tn": 130,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "frr": 0.0
+    }
+   },
+   "types": {
+    "trūkstošs kroņkorķis": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 10,
+     "also": 0
+    },
+    "anomāls kroņkorķis": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 10,
+     "also": 0
+    },
+    "trūkstoša etiķete": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 10,
+     "also": 0
+    },
+    "anomāla etiķete": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 10,
+     "also": 0
+    },
+    "šķība etiķete": {
+     "n": 10,
+     "rejected": 10,
+     "right": 0,
+     "extra": 10,
+     "also": 10
+    },
+    "nepietiekams pildījums": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 10,
+     "also": 0
+    },
+    "pārpildījums": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 10,
+     "also": 0
+    },
+    "pildījuma līmenis nav nosakāms": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 10,
+     "also": 0
+    }
+   },
+   "kinds": {
+    "nepareizs": {
+     "n": 4,
+     "rejected": 4,
+     "right": 4
+    },
+    "iespiests": {
+     "n": 1,
+     "rejected": 1,
+     "right": 1
+    },
+    "rusa": {
+     "n": 1,
+     "rejected": 1,
+     "right": 1
+    },
+    "noskrapets": {
+     "n": 1,
+     "rejected": 1,
+     "right": 1
+    },
+    "deformets": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "sasvernies": {
+     "n": 1,
+     "rejected": 1,
+     "right": 1
+    },
+    "ieplesta": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "saburzita": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "netira": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "saskrapeta": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "atlipusi": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "real_skew": {
+     "n": 2,
+     "rejected": 2,
+     "right": 0
+    },
+    "putas": {
+     "n": 4,
+     "rejected": 4,
+     "right": 4
+    },
+    "atspidums": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "kondensats": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "zem_etiketes": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    }
+   },
+   "fill_err": {
+    "n": 120,
+    "mae": 0.37559006734212147,
+    "bias": 0.35021463846842343,
+    "p95": 0.5538261328124973,
+    "max": 5.872661596679684
+   },
+   "confusion": {
+    "names": [
+     "derīga",
+     "trūkstošs kroņkorķis",
+     "anomāls kroņkorķis",
+     "trūkstoša etiķete",
+     "anomāla etiķete",
+     "šķība etiķete",
+     "nepietiekams pildījums",
+     "pārpildījums",
+     "pildījuma līmenis nav nosakāms"
+    ],
+    "matrix": [
+     [
+      0,
+      0,
+      60,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      10,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      10,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      10,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      10,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      10,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      10,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      10,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      10
+     ]
+    ]
+   }
+  },
+  {
+   "group": "Attēla kvalitāte",
+   "name": "kustības izplūdums 9 px",
+   "level": 1,
+   "n": 140,
+   "bottle": {
+    "tp": 80,
+    "fp": 32,
+    "fn": 0,
+    "tn": 28,
+    "precision": 0.7142857142857143,
+    "recall": 1.0,
+    "f1": 0.8333333333333334,
+    "frr": 0.5333333333333333,
+    "recall_ci": [
+     0.954180263735425,
+     1.0
+    ],
+    "frr_ci": [
+     0.40893208671135106,
+     0.65372298459012
+    ],
+    "precision_ci": [
+     0.6246060903274925,
+     0.7897528273670146
+    ]
+   },
+   "reasons": {
+    "trūkstošs kroņkorķis": {
+     "tp": 10,
+     "fp": 0,
+     "fn": 0,
+     "tn": 130,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "frr": 0.0
+    },
+    "anomāls kroņkorķis": {
+     "tp": 10,
+     "fp": 0,
+     "fn": 0,
+     "tn": 130,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "frr": 0.0
+    },
+    "trūkstoša etiķete": {
+     "tp": 10,
+     "fp": 0,
+     "fn": 0,
+     "tn": 130,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "frr": 0.0
+    },
+    "anomāla etiķete": {
+     "tp": 10,
+     "fp": 63,
+     "fn": 0,
+     "tn": 57,
+     "precision": 0.136986301369863,
+     "recall": 1.0,
+     "f1": 0.24096385542168675,
+     "frr": 0.525
+    },
+    "šķība etiķete": {
+     "tp": 10,
+     "fp": 0,
+     "fn": 0,
+     "tn": 130,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "frr": 0.0
+    },
+    "nepietiekams pildījums": {
+     "tp": 10,
+     "fp": 1,
+     "fn": 0,
+     "tn": 129,
+     "precision": 0.9090909090909091,
+     "recall": 1.0,
+     "f1": 0.9523809523809523,
+     "frr": 0.007692307692307693
+    },
+    "pārpildījums": {
+     "tp": 10,
+     "fp": 0,
+     "fn": 0,
+     "tn": 130,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "frr": 0.0
+    },
+    "pildījuma līmenis nav nosakāms": {
+     "tp": 10,
+     "fp": 0,
+     "fn": 0,
+     "tn": 130,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "frr": 0.0
+    }
+   },
+   "types": {
+    "trūkstošs kroņkorķis": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 7,
+     "also": 0
+    },
+    "anomāls kroņkorķis": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 6,
+     "also": 0
+    },
+    "trūkstoša etiķete": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 0,
+     "also": 0
+    },
+    "anomāla etiķete": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 0,
+     "also": 0
+    },
+    "šķība etiķete": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 0,
+     "also": 10
+    },
+    "nepietiekams pildījums": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 7,
+     "also": 0
+    },
+    "pārpildījums": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 6,
+     "also": 0
+    },
+    "pildījuma līmenis nav nosakāms": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 5,
+     "also": 0
+    }
+   },
+   "kinds": {
+    "nepareizs": {
+     "n": 4,
+     "rejected": 4,
+     "right": 4
+    },
+    "iespiests": {
+     "n": 1,
+     "rejected": 1,
+     "right": 1
+    },
+    "rusa": {
+     "n": 1,
+     "rejected": 1,
+     "right": 1
+    },
+    "noskrapets": {
+     "n": 1,
+     "rejected": 1,
+     "right": 1
+    },
+    "deformets": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "sasvernies": {
+     "n": 1,
+     "rejected": 1,
+     "right": 1
+    },
+    "ieplesta": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "saburzita": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "netira": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "saskrapeta": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "atlipusi": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "real_skew": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "putas": {
+     "n": 4,
+     "rejected": 4,
+     "right": 4
+    },
+    "atspidums": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "kondensats": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "zem_etiketes": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    }
+   },
+   "fill_err": {
+    "n": 120,
+    "mae": 0.15025159657796242,
+    "bias": 0.0605075505574522,
+    "p95": 0.3011766345214922,
+    "max": 5.465474023437494
+   },
+   "tilt_err": {
+    "n": 130,
+    "mae": 0.1350281260772936,
+    "bias": -0.018071086349202098,
+    "p95": 0.4034989154121239,
+    "max": 0.6816425066838852
+   },
+   "confusion": {
+    "names": [
+     "derīga",
+     "trūkstošs kroņkorķis",
+     "anomāls kroņkorķis",
+     "trūkstoša etiķete",
+     "anomāla etiķete",
+     "šķība etiķete",
+     "nepietiekams pildījums",
+     "pārpildījums",
+     "pildījuma līmenis nav nosakāms"
+    ],
+    "matrix": [
+     [
+      28,
+      0,
+      0,
+      0,
+      32,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      10,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      10,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      10,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      10,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      10,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      10,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      10,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      10
+     ]
+    ]
+   }
+  },
+  {
+   "group": "Attēla kvalitāte",
+   "name": "kustības izplūdums 25 px",
+   "level": 2,
+   "n": 140,
+   "bottle": {
+    "tp": 80,
+    "fp": 60,
+    "fn": 0,
+    "tn": 0,
+    "precision": 0.5714285714285714,
+    "recall": 1.0,
+    "f1": 0.7272727272727273,
+    "frr": 1.0,
+    "recall_ci": [
+     0.954180263735425,
+     1.0
+    ],
+    "frr_ci": [
+     0.9398260695220669,
+     0.9999999999999999
+    ],
+    "precision_ci": [
+     0.4886248912364871,
+     0.6504169436707997
+    ]
+   },
+   "reasons": {
+    "trūkstošs kroņkorķis": {
+     "tp": 10,
+     "fp": 1,
+     "fn": 0,
+     "tn": 129,
+     "precision": 0.9090909090909091,
+     "recall": 1.0,
+     "f1": 0.9523809523809523,
+     "frr": 0.007692307692307693
+    },
+    "anomāls kroņkorķis": {
+     "tp": 9,
+     "fp": 120,
+     "fn": 1,
+     "tn": 10,
+     "precision": 0.06976744186046512,
+     "recall": 0.9,
+     "f1": 0.12949640287769784,
+     "frr": 0.9230769230769231
+    },
+    "trūkstoša etiķete": {
+     "tp": 10,
+     "fp": 0,
+     "fn": 0,
+     "tn": 130,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "frr": 0.0
+    },
+    "anomāla etiķete": {
+     "tp": 10,
+     "fp": 110,
+     "fn": 0,
+     "tn": 10,
+     "precision": 0.08333333333333333,
+     "recall": 1.0,
+     "f1": 0.15384615384615385,
+     "frr": 0.9166666666666666
+    },
+    "šķība etiķete": {
+     "tp": 10,
+     "fp": 0,
+     "fn": 0,
+     "tn": 130,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "frr": 0.0
+    },
+    "nepietiekams pildījums": {
+     "tp": 10,
+     "fp": 1,
+     "fn": 0,
+     "tn": 129,
+     "precision": 0.9090909090909091,
+     "recall": 1.0,
+     "f1": 0.9523809523809523,
+     "frr": 0.007692307692307693
+    },
+    "pārpildījums": {
+     "tp": 10,
+     "fp": 0,
+     "fn": 0,
+     "tn": 130,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "frr": 0.0
+    },
+    "pildījuma līmenis nav nosakāms": {
+     "tp": 10,
+     "fp": 0,
+     "fn": 0,
+     "tn": 130,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "frr": 0.0
+    }
+   },
+   "types": {
+    "trūkstošs kroņkorķis": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 10,
+     "also": 0
+    },
+    "anomāls kroņkorķis": {
+     "n": 10,
+     "rejected": 10,
+     "right": 9,
+     "extra": 10,
+     "also": 0
+    },
+    "trūkstoša etiķete": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 10,
+     "also": 0
+    },
+    "anomāla etiķete": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 10,
+     "also": 0
+    },
+    "šķība etiķete": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 10,
+     "also": 10
+    },
+    "nepietiekams pildījums": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 10,
+     "also": 0
+    },
+    "pārpildījums": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 10,
+     "also": 0
+    },
+    "pildījuma līmenis nav nosakāms": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 10,
+     "also": 0
+    }
+   },
+   "kinds": {
+    "nepareizs": {
+     "n": 4,
+     "rejected": 4,
+     "right": 4
+    },
+    "iespiests": {
+     "n": 1,
+     "rejected": 1,
+     "right": 1
+    },
+    "rusa": {
+     "n": 1,
+     "rejected": 1,
+     "right": 1
+    },
+    "noskrapets": {
+     "n": 1,
+     "rejected": 1,
+     "right": 1
+    },
+    "deformets": {
+     "n": 2,
+     "rejected": 2,
+     "right": 1
+    },
+    "sasvernies": {
+     "n": 1,
+     "rejected": 1,
+     "right": 1
+    },
+    "ieplesta": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "saburzita": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "netira": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "saskrapeta": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "atlipusi": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "real_skew": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "putas": {
+     "n": 4,
+     "rejected": 4,
+     "right": 4
+    },
+    "atspidums": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "kondensats": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "zem_etiketes": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    }
+   },
+   "fill_err": {
+    "n": 120,
+    "mae": 0.179628943074545,
+    "bias": 0.016945792439777,
+    "p95": 0.38826100341797765,
+    "max": 5.315439892578112
+   },
+   "tilt_err": {
+    "n": 130,
+    "mae": 0.1334818723745679,
+    "bias": -0.01183945434646716,
+    "p95": 0.4524779674283907,
+    "max": 0.6545437544622663
+   },
+   "confusion": {
+    "names": [
+     "derīga",
+     "trūkstošs kroņkorķis",
+     "anomāls kroņkorķis",
+     "trūkstoša etiķete",
+     "anomāla etiķete",
+     "šķība etiķete",
+     "nepietiekams pildījums",
+     "pārpildījums",
+     "pildījuma līmenis nav nosakāms"
+    ],
+    "matrix": [
+     [
+      0,
+      0,
+      60,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      10,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      9,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      10,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      10,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      10,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      10,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      10,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      10
+     ]
+    ]
+   }
+  },
+  {
+   "group": "Attēla kvalitāte",
+   "name": "troksnis σ = 8",
+   "level": 1,
+   "n": 140,
+   "bottle": {
+    "tp": 79,
+    "fp": 0,
+    "fn": 1,
+    "tn": 60,
+    "precision": 1.0,
+    "recall": 0.9875,
+    "f1": 0.9937106918238994,
+    "frr": 0.0,
+    "recall_ci": [
+     0.9325356757603457,
+     0.9977900813816939
+    ],
+    "frr_ci": [
+     0.0,
+     0.06017393047793289
+    ],
+    "precision_ci": [
+     0.9536271631644004,
+     1.0
+    ]
+   },
+   "reasons": {
+    "trūkstošs kroņkorķis": {
+     "tp": 10,
+     "fp": 0,
+     "fn": 0,
+     "tn": 130,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "frr": 0.0
+    },
+    "anomāls kroņkorķis": {
+     "tp": 10,
+     "fp": 0,
+     "fn": 0,
+     "tn": 130,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "frr": 0.0
+    },
+    "trūkstoša etiķete": {
+     "tp": 10,
+     "fp": 0,
+     "fn": 0,
+     "tn": 130,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "frr": 0.0
+    },
+    "anomāla etiķete": {
+     "tp": 9,
+     "fp": 0,
+     "fn": 1,
+     "tn": 120,
+     "precision": 1.0,
+     "recall": 0.9,
+     "f1": 0.9473684210526315,
+     "frr": 0.0
+    },
+    "šķība etiķete": {
+     "tp": 10,
+     "fp": 0,
+     "fn": 0,
+     "tn": 130,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "frr": 0.0
+    },
+    "nepietiekams pildījums": {
+     "tp": 10,
+     "fp": 1,
+     "fn": 0,
+     "tn": 129,
+     "precision": 0.9090909090909091,
+     "recall": 1.0,
+     "f1": 0.9523809523809523,
+     "frr": 0.007692307692307693
+    },
+    "pārpildījums": {
+     "tp": 10,
+     "fp": 0,
+     "fn": 0,
+     "tn": 130,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "frr": 0.0
+    },
+    "pildījuma līmenis nav nosakāms": {
+     "tp": 10,
+     "fp": 0,
+     "fn": 0,
+     "tn": 130,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "frr": 0.0
+    }
+   },
+   "types": {
+    "trūkstošs kroņkorķis": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 0,
+     "also": 0
+    },
+    "anomāls kroņkorķis": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 1,
+     "also": 0
+    },
+    "trūkstoša etiķete": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 0,
+     "also": 0
+    },
+    "anomāla etiķete": {
+     "n": 10,
+     "rejected": 9,
+     "right": 9,
+     "extra": 0,
+     "also": 0
+    },
+    "šķība etiķete": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 0,
+     "also": 10
+    },
+    "nepietiekams pildījums": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 0,
+     "also": 0
+    },
+    "pārpildījums": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 0,
+     "also": 0
+    },
+    "pildījuma līmenis nav nosakāms": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 0,
+     "also": 0
+    }
+   },
+   "kinds": {
+    "nepareizs": {
+     "n": 4,
+     "rejected": 4,
+     "right": 4
+    },
+    "iespiests": {
+     "n": 1,
+     "rejected": 1,
+     "right": 1
+    },
+    "rusa": {
+     "n": 1,
+     "rejected": 1,
+     "right": 1
+    },
+    "noskrapets": {
+     "n": 1,
+     "rejected": 1,
+     "right": 1
+    },
+    "deformets": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "sasvernies": {
+     "n": 1,
+     "rejected": 1,
+     "right": 1
+    },
+    "ieplesta": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "saburzita": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "netira": {
+     "n": 2,
+     "rejected": 1,
+     "right": 1
+    },
+    "saskrapeta": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "atlipusi": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "real_skew": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "putas": {
+     "n": 4,
+     "rejected": 4,
+     "right": 4
+    },
+    "atspidums": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "kondensats": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "zem_etiketes": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    }
+   },
+   "fill_err": {
+    "n": 120,
+    "mae": 0.18580157816568915,
+    "bias": 0.13164103251139145,
+    "p95": 0.3747833044433626,
+    "max": 5.6947647216796895
+   },
+   "tilt_err": {
+    "n": 130,
+    "mae": 0.13310812842925945,
+    "bias": -0.020744274033451554,
+    "p95": 0.37948095901083084,
+    "max": 0.6634063861015322
+   },
+   "confusion": {
+    "names": [
+     "derīga",
+     "trūkstošs kroņkorķis",
+     "anomāls kroņkorķis",
+     "trūkstoša etiķete",
+     "anomāla etiķete",
+     "šķība etiķete",
+     "nepietiekams pildījums",
+     "pārpildījums",
+     "pildījuma līmenis nav nosakāms"
+    ],
+    "matrix": [
+     [
+      60,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      10,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      10,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      10,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      1,
+      0,
+      0,
+      0,
+      9,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      10,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      10,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      10,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      10
+     ]
+    ]
+   }
+  },
+  {
+   "group": "Attēla kvalitāte",
+   "name": "troksnis σ = 20",
+   "level": 2,
+   "n": 140,
+   "bottle": {
+    "tp": 80,
+    "fp": 60,
+    "fn": 0,
+    "tn": 0,
+    "precision": 0.5714285714285714,
+    "recall": 1.0,
+    "f1": 0.7272727272727273,
+    "frr": 1.0,
+    "recall_ci": [
+     0.954180263735425,
+     1.0
+    ],
+    "frr_ci": [
+     0.9398260695220669,
+     0.9999999999999999
+    ],
+    "precision_ci": [
+     0.4886248912364871,
+     0.6504169436707997
+    ]
+   },
+   "reasons": {
+    "trūkstošs kroņkorķis": {
+     "tp": 10,
+     "fp": 0,
+     "fn": 0,
+     "tn": 130,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "frr": 0.0
+    },
+    "anomāls kroņkorķis": {
+     "tp": 10,
+     "fp": 120,
+     "fn": 0,
+     "tn": 10,
+     "precision": 0.07692307692307693,
+     "recall": 1.0,
+     "f1": 0.14285714285714285,
+     "frr": 0.9230769230769231
+    },
+    "trūkstoša etiķete": {
+     "tp": 10,
+     "fp": 0,
+     "fn": 0,
+     "tn": 130,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "frr": 0.0
+    },
+    "anomāla etiķete": {
+     "tp": 10,
+     "fp": 94,
+     "fn": 0,
+     "tn": 26,
+     "precision": 0.09615384615384616,
+     "recall": 1.0,
+     "f1": 0.17543859649122806,
+     "frr": 0.7833333333333333
+    },
+    "šķība etiķete": {
+     "tp": 0,
+     "fp": 18,
+     "fn": 10,
+     "tn": 112,
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "frr": 0.13846153846153847
+    },
+    "nepietiekams pildījums": {
+     "tp": 9,
+     "fp": 1,
+     "fn": 1,
+     "tn": 129,
+     "precision": 0.9,
+     "recall": 0.9,
+     "f1": 0.9,
+     "frr": 0.007692307692307693
+    },
+    "pārpildījums": {
+     "tp": 9,
+     "fp": 0,
+     "fn": 1,
+     "tn": 130,
+     "precision": 1.0,
+     "recall": 0.9,
+     "f1": 0.9473684210526315,
+     "frr": 0.0
+    },
+    "pildījuma līmenis nav nosakāms": {
+     "tp": 10,
+     "fp": 2,
+     "fn": 0,
+     "tn": 128,
+     "precision": 0.8333333333333334,
+     "recall": 1.0,
+     "f1": 0.9090909090909091,
+     "frr": 0.015384615384615385
+    }
+   },
+   "types": {
+    "trūkstošs kroņkorķis": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 9,
+     "also": 0
+    },
+    "anomāls kroņkorķis": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 9,
+     "also": 0
+    },
+    "trūkstoša etiķete": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 10,
+     "also": 0
+    },
+    "anomāla etiķete": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 10,
+     "also": 0
+    },
+    "šķība etiķete": {
+     "n": 10,
+     "rejected": 10,
+     "right": 0,
+     "extra": 10,
+     "also": 10
+    },
+    "nepietiekams pildījums": {
+     "n": 10,
+     "rejected": 10,
+     "right": 9,
+     "extra": 10,
+     "also": 0
+    },
+    "pārpildījums": {
+     "n": 10,
+     "rejected": 10,
+     "right": 9,
+     "extra": 10,
+     "also": 0
+    },
+    "pildījuma līmenis nav nosakāms": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 10,
+     "also": 0
+    }
+   },
+   "kinds": {
+    "nepareizs": {
+     "n": 4,
+     "rejected": 4,
+     "right": 4
+    },
+    "iespiests": {
+     "n": 1,
+     "rejected": 1,
+     "right": 1
+    },
+    "rusa": {
+     "n": 1,
+     "rejected": 1,
+     "right": 1
+    },
+    "noskrapets": {
+     "n": 1,
+     "rejected": 1,
+     "right": 1
+    },
+    "deformets": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "sasvernies": {
+     "n": 1,
+     "rejected": 1,
+     "right": 1
+    },
+    "ieplesta": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "saburzita": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "netira": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "saskrapeta": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "atlipusi": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "real_skew": {
+     "n": 2,
+     "rejected": 2,
+     "right": 0
+    },
+    "putas": {
+     "n": 4,
+     "rejected": 4,
+     "right": 4
+    },
+    "atspidums": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "kondensats": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "zem_etiketes": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    }
+   },
+   "fill_err": {
+    "n": 118,
+    "mae": 0.20055896502995824,
+    "bias": 0.1308069568698674,
+    "p95": 0.3400912084960971,
+    "max": 5.503474707031259
+   },
+   "tilt_err": {
+    "n": 130,
+    "mae": 1.5086626353606898,
+    "bias": -0.46854590007882146,
+    "p95": 5.625427177977492,
+    "max": 12.046186322343418
+   },
+   "confusion": {
+    "names": [
+     "derīga",
+     "trūkstošs kroņkorķis",
+     "anomāls kroņkorķis",
+     "trūkstoša etiķete",
+     "anomāla etiķete",
+     "šķība etiķete",
+     "nepietiekams pildījums",
+     "pārpildījums",
+     "pildījuma līmenis nav nosakāms"
+    ],
+    "matrix": [
+     [
+      0,
+      0,
+      60,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      10,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      10,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      10,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      10,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      10,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      9,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      9,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      10
+     ]
+    ]
+   }
+  },
+  {
+   "group": "Attēla kvalitāte",
+   "name": "JPEG kvalitāte 50",
+   "level": 1,
+   "n": 140,
+   "bottle": {
+    "tp": 80,
+    "fp": 0,
+    "fn": 0,
+    "tn": 60,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "frr": 0.0,
+    "recall_ci": [
+     0.954180263735425,
+     1.0
+    ],
+    "frr_ci": [
+     0.0,
+     0.06017393047793289
+    ],
+    "precision_ci": [
+     0.954180263735425,
+     1.0
+    ]
+   },
+   "reasons": {
+    "trūkstošs kroņkorķis": {
+     "tp": 10,
+     "fp": 0,
+     "fn": 0,
+     "tn": 130,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "frr": 0.0
+    },
+    "anomāls kroņkorķis": {
+     "tp": 10,
+     "fp": 0,
+     "fn": 0,
+     "tn": 130,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "frr": 0.0
+    },
+    "trūkstoša etiķete": {
+     "tp": 10,
+     "fp": 0,
+     "fn": 0,
+     "tn": 130,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "frr": 0.0
+    },
+    "anomāla etiķete": {
+     "tp": 10,
+     "fp": 0,
+     "fn": 0,
+     "tn": 120,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "frr": 0.0
+    },
+    "šķība etiķete": {
+     "tp": 10,
+     "fp": 0,
+     "fn": 0,
+     "tn": 130,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "frr": 0.0
+    },
+    "nepietiekams pildījums": {
+     "tp": 10,
+     "fp": 1,
+     "fn": 0,
+     "tn": 129,
+     "precision": 0.9090909090909091,
+     "recall": 1.0,
+     "f1": 0.9523809523809523,
+     "frr": 0.007692307692307693
+    },
+    "pārpildījums": {
+     "tp": 10,
+     "fp": 0,
+     "fn": 0,
+     "tn": 130,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "frr": 0.0
+    },
+    "pildījuma līmenis nav nosakāms": {
+     "tp": 10,
+     "fp": 0,
+     "fn": 0,
+     "tn": 130,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "frr": 0.0
+    }
+   },
+   "types": {
+    "trūkstošs kroņkorķis": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 0,
+     "also": 0
+    },
+    "anomāls kroņkorķis": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 1,
+     "also": 0
+    },
+    "trūkstoša etiķete": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 0,
+     "also": 0
+    },
+    "anomāla etiķete": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 0,
+     "also": 0
+    },
+    "šķība etiķete": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 0,
+     "also": 10
+    },
+    "nepietiekams pildījums": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 0,
+     "also": 0
+    },
+    "pārpildījums": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 0,
+     "also": 0
+    },
+    "pildījuma līmenis nav nosakāms": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 0,
+     "also": 0
+    }
+   },
+   "kinds": {
+    "nepareizs": {
+     "n": 4,
+     "rejected": 4,
+     "right": 4
+    },
+    "iespiests": {
+     "n": 1,
+     "rejected": 1,
+     "right": 1
+    },
+    "rusa": {
+     "n": 1,
+     "rejected": 1,
+     "right": 1
+    },
+    "noskrapets": {
+     "n": 1,
+     "rejected": 1,
+     "right": 1
+    },
+    "deformets": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "sasvernies": {
+     "n": 1,
+     "rejected": 1,
+     "right": 1
+    },
+    "ieplesta": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "saburzita": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "netira": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "saskrapeta": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "atlipusi": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "real_skew": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "putas": {
+     "n": 4,
+     "rejected": 4,
+     "right": 4
+    },
+    "atspidums": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "kondensats": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "zem_etiketes": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    }
+   },
+   "fill_err": {
+    "n": 120,
+    "mae": 0.21804010599772147,
+    "bias": 0.1752746010335286,
+    "p95": 0.38994527343749463,
+    "max": 5.3674125000000075
+   },
+   "tilt_err": {
+    "n": 130,
+    "mae": 0.1400104121484424,
+    "bias": -0.0185612701995349,
+    "p95": 0.4276573744866153,
+    "max": 0.9738433141464653
+   },
+   "confusion": {
+    "names": [
+     "derīga",
+     "trūkstošs kroņkorķis",
+     "anomāls kroņkorķis",
+     "trūkstoša etiķete",
+     "anomāla etiķete",
+     "šķība etiķete",
+     "nepietiekams pildījums",
+     "pārpildījums",
+     "pildījuma līmenis nav nosakāms"
+    ],
+    "matrix": [
+     [
+      60,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      10,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      10,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      10,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      10,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      10,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      10,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      10,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      10
+     ]
+    ]
+   }
+  },
+  {
+   "group": "Attēla kvalitāte",
+   "name": "JPEG kvalitāte 15",
+   "level": 2,
+   "n": 140,
+   "bottle": {
+    "tp": 80,
+    "fp": 60,
+    "fn": 0,
+    "tn": 0,
+    "precision": 0.5714285714285714,
+    "recall": 1.0,
+    "f1": 0.7272727272727273,
+    "frr": 1.0,
+    "recall_ci": [
+     0.954180263735425,
+     1.0
+    ],
+    "frr_ci": [
+     0.9398260695220669,
+     0.9999999999999999
+    ],
+    "precision_ci": [
+     0.4886248912364871,
+     0.6504169436707997
+    ]
+   },
+   "reasons": {
+    "trūkstošs kroņkorķis": {
+     "tp": 10,
+     "fp": 0,
+     "fn": 0,
+     "tn": 130,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "frr": 0.0
+    },
+    "anomāls kroņkorķis": {
+     "tp": 10,
+     "fp": 120,
+     "fn": 0,
+     "tn": 10,
+     "precision": 0.07692307692307693,
+     "recall": 1.0,
+     "f1": 0.14285714285714285,
+     "frr": 0.9230769230769231
+    },
+    "trūkstoša etiķete": {
+     "tp": 10,
+     "fp": 0,
+     "fn": 0,
+     "tn": 130,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "frr": 0.0
+    },
+    "anomāla etiķete": {
+     "tp": 10,
+     "fp": 110,
+     "fn": 0,
+     "tn": 10,
+     "precision": 0.08333333333333333,
+     "recall": 1.0,
+     "f1": 0.15384615384615385,
+     "frr": 0.9166666666666666
+    },
+    "šķība etiķete": {
+     "tp": 10,
+     "fp": 0,
+     "fn": 0,
+     "tn": 130,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "frr": 0.0
+    },
+    "nepietiekams pildījums": {
+     "tp": 10,
+     "fp": 1,
+     "fn": 0,
+     "tn": 129,
+     "precision": 0.9090909090909091,
+     "recall": 1.0,
+     "f1": 0.9523809523809523,
+     "frr": 0.007692307692307693
+    },
+    "pārpildījums": {
+     "tp": 10,
+     "fp": 0,
+     "fn": 0,
+     "tn": 130,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "frr": 0.0
+    },
+    "pildījuma līmenis nav nosakāms": {
+     "tp": 10,
+     "fp": 0,
+     "fn": 0,
+     "tn": 130,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "frr": 0.0
+    }
+   },
+   "types": {
+    "trūkstošs kroņkorķis": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 10,
+     "also": 0
+    },
+    "anomāls kroņkorķis": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 10,
+     "also": 0
+    },
+    "trūkstoša etiķete": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 10,
+     "also": 0
+    },
+    "anomāla etiķete": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 10,
+     "also": 0
+    },
+    "šķība etiķete": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 10,
+     "also": 10
+    },
+    "nepietiekams pildījums": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 10,
+     "also": 0
+    },
+    "pārpildījums": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 10,
+     "also": 0
+    },
+    "pildījuma līmenis nav nosakāms": {
+     "n": 10,
+     "rejected": 10,
+     "right": 10,
+     "extra": 10,
+     "also": 0
+    }
+   },
+   "kinds": {
+    "nepareizs": {
+     "n": 4,
+     "rejected": 4,
+     "right": 4
+    },
+    "iespiests": {
+     "n": 1,
+     "rejected": 1,
+     "right": 1
+    },
+    "rusa": {
+     "n": 1,
+     "rejected": 1,
+     "right": 1
+    },
+    "noskrapets": {
+     "n": 1,
+     "rejected": 1,
+     "right": 1
+    },
+    "deformets": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "sasvernies": {
+     "n": 1,
+     "rejected": 1,
+     "right": 1
+    },
+    "ieplesta": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "saburzita": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "netira": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "saskrapeta": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "atlipusi": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "real_skew": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "putas": {
+     "n": 4,
+     "rejected": 4,
+     "right": 4
+    },
+    "atspidums": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "kondensats": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    },
+    "zem_etiketes": {
+     "n": 2,
+     "rejected": 2,
+     "right": 2
+    }
+   },
+   "fill_err": {
+    "n": 120,
+    "mae": 0.2688089272054028,
+    "bias": 0.22006266581217312,
+    "p95": 0.6301826782226534,
+    "max": 5.7299378417968825
+   },
+   "tilt_err": {
+    "n": 130,
+    "mae": 0.1476068328884393,
+    "bias": 0.0031490583106395255,
+    "p95": 0.4256111308661247,
+    "max": 0.6953572116464215
+   },
+   "confusion": {
+    "names": [
+     "derīga",
+     "trūkstošs kroņkorķis",
+     "anomāls kroņkorķis",
+     "trūkstoša etiķete",
+     "anomāla etiķete",
+     "šķība etiķete",
+     "nepietiekams pildījums",
+     "pārpildījums",
+     "pildījuma līmenis nav nosakāms"
+    ],
+    "matrix": [
+     [
+      0,
+      0,
+      60,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      10,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      10,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      10,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      10,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      10,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      10,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      10,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      10
+     ]
+    ]
+   }
+  }
+ ]
+}

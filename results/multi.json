@@ -1,0 +1,536 @@
+{
+ "n": 10,
+ "bottle": {
+  "tp": 10,
+  "fp": 0,
+  "fn": 0,
+  "tn": 0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "f1": 1.0,
+  "frr": NaN,
+  "recall_ci": [
+   0.7224598312333834,
+   1.0
+  ],
+  "frr_ci": [
+   NaN,
+   NaN
+  ],
+  "precision_ci": [
+   0.7224598312333834,
+   1.0
+  ]
+ },
+ "reasons": {
+  "trūkstošs kroņkorķis": {
+   "tp": 4,
+   "fp": 0,
+   "fn": 0,
+   "tn": 6,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "frr": 0.0
+  },
+  "anomāls kroņkorķis": {
+   "tp": 2,
+   "fp": 0,
+   "fn": 0,
+   "tn": 8,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "frr": 0.0
+  },
+  "trūkstoša etiķete": {
+   "tp": 4,
+   "fp": 0,
+   "fn": 0,
+   "tn": 6,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "frr": 0.0
+  },
+  "anomāla etiķete": {
+   "tp": 0,
+   "fp": 0,
+   "fn": 0,
+   "tn": 6,
+   "precision": NaN,
+   "recall": NaN,
+   "f1": NaN,
+   "frr": 0.0
+  },
+  "šķība etiķete": {
+   "tp": 4,
+   "fp": 0,
+   "fn": 0,
+   "tn": 6,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "frr": 0.0
+  },
+  "nepietiekams pildījums": {
+   "tp": 4,
+   "fp": 0,
+   "fn": 0,
+   "tn": 6,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "frr": 0.0
+  },
+  "pārpildījums": {
+   "tp": 2,
+   "fp": 0,
+   "fn": 0,
+   "tn": 8,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "frr": 0.0
+  },
+  "pildījuma līmenis nav nosakāms": {
+   "tp": 0,
+   "fp": 0,
+   "fn": 0,
+   "tn": 10,
+   "precision": NaN,
+   "recall": NaN,
+   "f1": NaN,
+   "frr": 0.0
+  }
+ },
+ "types": {
+  "trūkstošs kroņkorķis": {
+   "n": 4,
+   "rejected": 4,
+   "right": 4,
+   "extra": 0,
+   "also": 2
+  },
+  "anomāls kroņkorķis": {
+   "n": 2,
+   "rejected": 2,
+   "right": 2,
+   "extra": 0,
+   "also": 0
+  },
+  "trūkstoša etiķete": {
+   "n": 4,
+   "rejected": 4,
+   "right": 4,
+   "extra": 0,
+   "also": 0
+  },
+  "anomāla etiķete": {
+   "n": 0,
+   "rejected": 0,
+   "right": 0,
+   "extra": 0,
+   "also": 0
+  },
+  "šķība etiķete": {
+   "n": 4,
+   "rejected": 4,
+   "right": 4,
+   "extra": 0,
+   "also": 4
+  },
+  "nepietiekams pildījums": {
+   "n": 4,
+   "rejected": 4,
+   "right": 4,
+   "extra": 0,
+   "also": 2
+  },
+  "pārpildījums": {
+   "n": 2,
+   "rejected": 2,
+   "right": 2,
+   "extra": 0,
+   "also": 0
+  },
+  "pildījuma līmenis nav nosakāms": {
+   "n": 0,
+   "rejected": 0,
+   "right": 0,
+   "extra": 0,
+   "also": 0
+  }
+ },
+ "kinds": {
+  "iespiests": {
+   "n": 1,
+   "rejected": 1,
+   "right": 1
+  },
+  "sasvernies": {
+   "n": 1,
+   "rejected": 1,
+   "right": 1
+  },
+  "real_skew": {
+   "n": 1,
+   "rejected": 1,
+   "right": 1
+  }
+ },
+ "fill_err": {
+  "n": 6,
+  "mae": 0.3316828938802079,
+  "bias": 0.2804701822916649,
+  "p95": 0.8961975463867153,
+  "max": 1.0848330566406226
+ },
+ "tilt_err": {
+  "n": 6,
+  "mae": 0.3543035379035464,
+  "bias": -0.3543035379035464,
+  "p95": 0.6297447909693488,
+  "max": 0.7131788906318732
+ },
+ "confusion": {
+  "names": [
+   "derīga",
+   "trūkstošs kroņkorķis",
+   "anomāls kroņkorķis",
+   "trūkstoša etiķete",
+   "anomāla etiķete",
+   "šķība etiķete",
+   "nepietiekams pildījums",
+   "pārpildījums",
+   "pildījuma līmenis nav nosakāms"
+  ],
+  "matrix": [
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    4,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  ]
+ },
+ "rows": [
+  {
+   "id": "MU0001",
+   "truth": [
+    "trūkstoša etiķete",
+    "nepietiekams pildījums"
+   ],
+   "found": [
+    "trūkstoša etiķete",
+    "nepietiekams pildījums"
+   ],
+   "kind": "",
+   "severity": 0.687,
+   "fill_true": 70.65,
+   "fill": 70.76017045898438,
+   "tilt_true": null,
+   "tilt": null,
+   "label": null,
+   "cap": 8.674450874328613,
+   "fill_err": 0.11017045898437061,
+   "tilt_err": null,
+   "ms": 141.69994399981078
+  },
+  {
+   "id": "MU0002",
+   "truth": [
+    "trūkstošs kroņkorķis",
+    "šķība etiķete"
+   ],
+   "found": [
+    "trūkstošs kroņkorķis",
+    "šķība etiķete",
+    "anomāla etiķete"
+   ],
+   "kind": "",
+   "severity": 0.056,
+   "fill_true": 35.0,
+   "fill": null,
+   "tilt_true": -5.23,
+   "tilt": -5.581123945397726,
+   "label": 12.850481033325195,
+   "cap": null,
+   "fill_err": null,
+   "tilt_err": -0.35112394539772573,
+   "ms": 112.86319800001365
+  },
+  {
+   "id": "MU0003",
+   "truth": [
+    "anomāls kroņkorķis",
+    "pārpildījums"
+   ],
+   "found": [
+    "pārpildījums",
+    "anomāls kroņkorķis"
+   ],
+   "kind": "iespiests",
+   "severity": 0.944,
+   "fill_true": 26.59,
+   "fill": 26.43636186523437,
+   "tilt_true": -0.1,
+   "tilt": -0.31213526395797087,
+   "label": 6.563835144042969,
+   "cap": 12.496001243591309,
+   "fill_err": -0.15363813476562882,
+   "tilt_err": -0.21213526395797086,
+   "ms": 153.40113699949143
+  },
+  {
+   "id": "MU0004",
+   "truth": [
+    "šķība etiķete",
+    "nepietiekams pildījums"
+   ],
+   "found": [
+    "nepietiekams pildījums",
+    "šķība etiķete",
+    "anomāla etiķete"
+   ],
+   "kind": "",
+   "severity": 0.549,
+   "fill_true": 72.58,
+   "fill": 72.91029101562499,
+   "tilt_true": -6.2,
+   "tilt": -6.913178890631873,
+   "label": 14.010807037353516,
+   "cap": 8.81139087677002,
+   "fill_err": 0.33029101562499363,
+   "tilt_err": -0.7131788906318732,
+   "ms": 138.63241900071444
+  },
+  {
+   "id": "MU0005",
+   "truth": [
+    "trūkstošs kroņkorķis",
+    "trūkstoša etiķete"
+   ],
+   "found": [
+    "trūkstošs kroņkorķis",
+    "trūkstoša etiķete"
+   ],
+   "kind": "",
+   "severity": 0.06,
+   "fill_true": 34.89,
+   "fill": null,
+   "tilt_true": null,
+   "tilt": null,
+   "label": null,
+   "cap": null,
+   "fill_err": null,
+   "tilt_err": null,
+   "ms": 87.08270599981915
+  },
+  {
+   "id": "MU0006",
+   "truth": [
+    "trūkstoša etiķete",
+    "nepietiekams pildījums"
+   ],
+   "found": [
+    "trūkstoša etiķete",
+    "nepietiekams pildījums"
+   ],
+   "kind": "",
+   "severity": 0.704,
+   "fill_true": 48.87,
+   "fill": 49.025770166015626,
+   "tilt_true": null,
+   "tilt": null,
+   "label": null,
+   "cap": 8.960546493530273,
+   "fill_err": 0.15577016601562832,
+   "tilt_err": null,
+   "ms": 114.34581600042293
+  },
+  {
+   "id": "MU0007",
+   "truth": [
+    "trūkstošs kroņkorķis",
+    "šķība etiķete"
+   ],
+   "found": [
+    "trūkstošs kroņkorķis",
+    "šķība etiķete",
+    "anomāla etiķete"
+   ],
+   "kind": "",
+   "severity": 0.85,
+   "fill_true": 35.03,
+   "fill": null,
+   "tilt_true": -3.7,
+   "tilt": -4.0733029751528615,
+   "label": 11.220224380493164,
+   "cap": null,
+   "fill_err": null,
+   "tilt_err": -0.37330297515286137,
+   "ms": 113.48561700106075
+  },
+  {
+   "id": "MU0008",
+   "truth": [
+    "anomāls kroņkorķis",
+    "pārpildījums"
+   ],
+   "found": [
+    "pārpildījums",
+    "anomāls kroņkorķis"
+   ],
+   "kind": "sasvernies",
+   "severity": 0.678,
+   "fill_true": 26.22,
+   "fill": 27.30483305664062,
+   "tilt_true": 0.07,
+   "tilt": -0.0266376602990715,
+   "label": 6.382132530212402,
+   "cap": 12.898988723754883,
+   "fill_err": 1.0848330566406226,
+   "tilt_err": -0.0966376602990715,
+   "ms": 135.52303700089396
+  },
+  {
+   "id": "MU0009",
+   "truth": [
+    "šķība etiķete",
+    "nepietiekams pildījums"
+   ],
+   "found": [
+    "nepietiekams pildījums",
+    "šķība etiķete",
+    "anomāla etiķete"
+   ],
+   "kind": "real_skew",
+   "severity": 0.279,
+   "fill_true": 58.34,
+   "fill": 58.49539453125001,
+   "tilt_true": 12.0,
+   "tilt": 11.620557508018225,
+   "label": 15.4233980178833,
+   "cap": 8.81165599822998,
+   "fill_err": 0.15539453125000335,
+   "tilt_err": -0.3794424919817754,
+   "ms": 129.62473900006444
+  },
+  {
+   "id": "MU0010",
+   "truth": [
+    "trūkstošs kroņkorķis",
+    "trūkstoša etiķete"
+   ],
+   "found": [
+    "trūkstošs kroņkorķis",
+    "trūkstoša etiķete"
+   ],
+   "kind": "",
+   "severity": 0.302,
+   "fill_true": 34.23,
+   "fill": null,
+   "tilt_true": null,
+   "tilt": null,
+   "label": null,
+   "cap": null,
+   "fill_err": null,
+   "tilt_err": null,
+   "ms": 83.27992699923925
+  }
+ ]
+}

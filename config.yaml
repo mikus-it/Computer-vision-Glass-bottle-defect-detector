@@ -1,0 +1,43 @@
+# Pudeļu inspekcijas prototipa konfigurācija.
+# Sliekšņus, pielaides, kalibrāciju un modeļus var mainīt bez koda labošanas.
+
+models:
+  detector: models/detector.onnx
+  anomaly_label: models/anomaly_label.onnx
+  anomaly_cap: models/anomaly_cap.onnx
+  provider: cpu                  # cpu vai cuda
+  threads: 2                     # ONNX Runtime pavedienu skaits
+
+detector:
+  confidence:                    # ticamības sliekšņi, noteikti ar sliekšņu kopu
+    cap: 0.70
+    fill_line: 0.27
+    label: 0.49
+
+calibration:
+  mm_per_px: 0.1510              # mēroga koeficients k, mm/px (1.1. formula)
+  reference_mm: 28.6             # etalona (aizvalcēta kroņkorķa) platums, mm
+
+fill:                            # PIEŅEMTS, jāsaskaņo ar uzņēmumu
+  min_mm: 29.0
+  max_mm: 39.0
+
+label:
+  max_tilt_deg: 2.0              # PIEŅEMTS, jāsaskaņo ar uzņēmumu
+
+anomaly:
+  input_size: 256
+  margin:                        # izgriezuma paplašinājums, daļa no izmēra
+    label: 0.00
+    cap: 0.06
+  threshold:                     # sliekšņi, noteikti ar sliekšņu kopu
+    label: 10.51
+    cap: 11.48
+
+stream:
+  bottles_per_second: 3.89       # 14 000 pudeļu stundā
+
+output:
+  dir: output
+  log: csv                       # csv vai json
+  save_images: rejected          # none, rejected vai all
